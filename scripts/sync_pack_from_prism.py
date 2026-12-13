@@ -21,8 +21,7 @@ PRISM_INSTANCES = Path.home() / "AppData/Roaming/PrismLauncher/instances"
 SHARED_SERVER_LIST = Path.home() / ".pikselblok/shared-server-list/servers.dat"
 PACKWIZ = Path.home() / "go/bin/packwiz.exe"
 CONTENT_FOLDERS = ("mods", "resourcepacks", "shaderpacks")
-# Dev-only mod (remote control API for agents) and per-server/per-world minihud data: never shipped.
-EXCLUDED_FILE_PREFIXES = ("agent-client",)
+# Per-server/per-world minihud data from the owner's own play: never shipped.
 EXCLUDED_CONFIG_FOLDERS = ("minihud",)
 USER_AGENT = "piksel-optimized-pack-sync"
 
@@ -70,7 +69,7 @@ def sync_content_folders(game_folder: Path) -> None:
         path
         for folder in CONTENT_FOLDERS
         for path in sorted((game_folder / folder).glob("*"))
-        if path.is_file() and not path.name.startswith(EXCLUDED_FILE_PREFIXES)
+        if path.is_file()
     ]
     sha1_to_path = {hashlib.sha1(path.read_bytes()).hexdigest(): path for path in files}
     versions_by_sha1 = modrinth_post("/version_files", {"hashes": list(sha1_to_path), "algorithm": "sha1"})
@@ -98,11 +97,9 @@ def sync_config_and_options(game_folder: Path) -> None:
         ignore=lambda folder, names: [n for n in names if Path(folder) == game_folder / "config" and n in EXCLUDED_CONFIG_FOLDERS],
     )
     options = (game_folder / "options.txt").read_text(encoding="utf-8").splitlines()
-    # The agent setup turns pause-on-focus-loss off and remembers the last server; players get defaults.
-    options = [
-        "pauseOnLostFocus:true" if line.startswith("pauseOnLostFocus:") else "lastServer:" if line.startswith("lastServer:") else line
-        for line in options
-    ]
+    # pauseOnLostFocus stays false: the agent-client cannot move the player while the game is paused,
+    # and the player is usually in the AI chat window, not the game, while an agent drives it.
+    options = ["lastServer:" if line.startswith("lastServer:") else line for line in options]
     (PACK_FOLDER / "options.txt").write_text("\n".join(options) + "\n", encoding="utf-8", newline="\n")
     shutil.copy2(SHARED_SERVER_LIST, PACK_FOLDER / "servers.dat")
 

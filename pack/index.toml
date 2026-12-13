@@ -593,6 +593,10 @@ file = "config/zoomify.json"
 hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
+file = "mods/agent-client-1.21.11-0.1.0+1.21.11.jar"
+hash = "d5e1133cbd174c16cbb74acc382cafb40885b704f1567d5629df622bfc9aadec"
+
+[[files]]
 file = "mods/animaticarefabricated.pw.toml"
 hash = "8e3a4e5d87dbfc3b08ba024d2297d4d745ab73c7d74684bc93cdc0ac55318868"
 metafile = true
@@ -952,7 +956,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "321f6d08d28148f64b6c374ebbd2b5c9c38ea487d92edd1a77fce188f8f62e35"
+hash = "777af5e466dfe311887128831d185992bec3f73715ce4f5726f3dece68e039ba"
 preserve = true
 
 [[files]]
@@ -971,7 +975,7 @@ metafile = true
 
 [[files]]
 file = "servers.dat"
-hash = "495333ea9c3985b0143fa30152835ec250c8c2bb19b66f6906291c70a3d043e3"
+hash = "49d91c74046d56e439606c3c167d3a0adb75e8376e83a00395f4ba8fe12183c1"
 preserve = true
 
 [[files]]
