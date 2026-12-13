@@ -1,0 +1,13 @@
+name = "Config Manager"
+filename = "ConfigManager-fabric-1.21.x-1.1.5.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/jlNms3Jp/versions/VsQ95AAo/ConfigManager-fabric-1.21.x-1.1.5.jar"
+hash-format = "sha512"
+hash = "ba8fd5a24c47e9c7b5b7b8d266ae3d2fa4ee99976c97e5650ca1d5a2c8d60d3253473751f9be02200c68317b8a91fef6a7938355c8bf03dfc22dce706625566d"
+
+[update]
+[update.modrinth]
+mod-id = "jlNms3Jp"
+version = "VsQ95AAo"

@@ -1,0 +1,13 @@
+name = "MixinTrace Reborn"
+filename = "mixintrace-1.0-1.21.11-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ok6FyXJ9/versions/qicBuhOz/mixintrace-1.0-1.21.11-fabric.jar"
+hash-format = "sha512"
+hash = "ccb4207c7e33b5a871edf384b73c6ca04c94dddde6f7366d8de1613517da6d4d45a5a6f8dada435cef6579a6929bae61c1d3cca7e384a2a9d300c5ddc043f2a0"
+
+[update]
+[update.modrinth]
+mod-id = "Ok6FyXJ9"
+version = "qicBuhOz"

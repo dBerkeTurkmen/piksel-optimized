@@ -1,0 +1,1 @@
+{"main_menu": {"bottom_right": [{"text": "Piksel Optimized"}]}, "pause_menu": {"bottom_right": [{"translate": "fo.pauseMenu.e4mc", "fallback": "Play together in singleplayer via %s", "color": "dark_gray", "with": [{"translate": "options.worldOptions.button"}]}]}}
