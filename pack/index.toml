@@ -182,7 +182,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "80fbf45be0777ba0ac39c28c021743e21b6a9a51e1a43ca971d6fcb70a769593"
+hash = "e8b30ec22f1cb37f2fd7387d4f44b7a9f22121b94df1ac287966cf5670c820dd"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
@@ -218,7 +218,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "7b434d4e7f3d6e4eaf6c57d1a4b13cb9f08e48321bdbf222f566612614eea7f0"
+hash = "93cc05bf6bd2a64a7ff898d404556dd1ac19d69fd56a1ff2c4098d2930aa078b"
 
 [[files]]
 file = "config/isxander-main-menu-credits.json"
@@ -892,7 +892,7 @@ metafile = true
 
 [[files]]
 file = "mods/server-browser-1.21.11-0.1.0+1.21.11.jar"
-hash = "4030386c2622a014b45a2cfd906434b6be2e1ebebcb42149a6eba14597b21637"
+hash = "cabbeb311698c33bc3bd3afaebff493b338cba4513b3834f19185abca43efed1"
 
 [[files]]
 file = "mods/shulkerboxtooltip.pw.toml"
@@ -970,7 +970,7 @@ metafile = true
 
 [[files]]
 file = "servers.dat"
-hash = "789f23f67417c1d9acbbeeec86245bdbcf32e2d5bbf67b1e8407da9d2a56f5a1"
+hash = "111c47f5da117e9d2b2ecdc19fccf212e9a5e6ece442fe7f9bbae749d66f2b6c"
 preserve = true
 
 [[files]]
