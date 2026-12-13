@@ -182,7 +182,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "e8b30ec22f1cb37f2fd7387d4f44b7a9f22121b94df1ac287966cf5670c820dd"
+hash = "d49314795dfd3d9c3c15e26ee73a1b9a152e6a38b30a790a6ccce427132065de"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
@@ -218,7 +218,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "93cc05bf6bd2a64a7ff898d404556dd1ac19d69fd56a1ff2c4098d2930aa078b"
+hash = "b83c9bd9540f8862779e74b20b16a9f38e883407aa0bfaad70f8a2c27be2cf80"
 
 [[files]]
 file = "config/isxander-main-menu-credits.json"
@@ -737,11 +737,6 @@ hash = "d46f1606904652805121033eeee6d9fb45e1bb8704de365b8121f1f0ebeea6d5"
 metafile = true
 
 [[files]]
-file = "mods/freecam.pw.toml"
-hash = "7738b78078e6f2d7748d6a3357cccfe4ec15146847be83bad2dd5d68f78c0700"
-metafile = true
-
-[[files]]
 file = "mods/held-item-info.pw.toml"
 hash = "15bce919514325447e487d260ec4458165fb4537ccadb9a0e740df4bcf3cb0ef"
 metafile = true
@@ -970,7 +965,7 @@ metafile = true
 
 [[files]]
 file = "servers.dat"
-hash = "111c47f5da117e9d2b2ecdc19fccf212e9a5e6ece442fe7f9bbae749d66f2b6c"
+hash = "1bb0fbaacbee6e0c47abc7d8c2a16c678b60f62cd7234da78061cb3df053a1bf"
 preserve = true
 
 [[files]]
