@@ -1,12 +1,12 @@
 # Piksel Optimized
 
-Minecraft 1.21.11 Fabric performans ve kalite paketi (Fabulously Optimized tabanlı).
+Minecraft 1.21.11 Fabric performance and visuals modpack, based on Fabulously Optimized.
 
-## Kurulum (Prism Launcher)
+## Install (Prism Launcher)
 
-1. [Prism Launcher](https://prismlauncher.org) kur, Microsoft hesabınla giriş yap.
-2. **Add Instance → Import** seç, şu adresi yapıştır ve OK'e bas:
+1. Install [Prism Launcher](https://prismlauncher.org) and sign in with your Microsoft account.
+2. Choose **Add Instance → Import**, paste this address and press OK:
    `https://github.com/dBerkeTurkmen/piksel-optimized/raw/main/prism/Piksel-Optimized.zip`
-3. **Launch**. İlk açılışta modlar indirilir (küçük bir pencere çıkar), sonra oyun açılır.
+3. Press **Launch**. On the first launch a small window downloads the mods, then the game starts.
 
-Güncellemeler kendiliğinden gelir: oyunu her açtığında paket kontrol edilir, yeni bir şey varsa indirilir.
+Updates arrive by themselves: the pack is checked on every launch and anything new is downloaded.
