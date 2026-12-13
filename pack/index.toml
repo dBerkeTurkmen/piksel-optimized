@@ -971,7 +971,7 @@ metafile = true
 
 [[files]]
 file = "servers.dat"
-hash = "73713d71ba43703725199088272f7b30acd8ff82745fcdadfac0ffd3fa9c8bdb"
+hash = "495333ea9c3985b0143fa30152835ec250c8c2bb19b66f6906291c70a3d043e3"
 preserve = true
 
 [[files]]
