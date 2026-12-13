@@ -69,7 +69,7 @@ def sync_content_folders(game_folder: Path) -> None:
         path
         for folder in CONTENT_FOLDERS
         for path in sorted((game_folder / folder).glob("*"))
-        if path.is_file()
+        if path.is_file() and path.suffix != ".disabled"
     ]
     sha1_to_path = {hashlib.sha1(path.read_bytes()).hexdigest(): path for path in files}
     versions_by_sha1 = modrinth_post("/version_files", {"hashes": list(sha1_to_path), "algorithm": "sha1"})

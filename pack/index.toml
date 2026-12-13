@@ -182,7 +182,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "f5d50582ca4e795f7d57e78a75f2547c2b64db447f8f4cee87b988d083b66462"
+hash = "80fbf45be0777ba0ac39c28c021743e21b6a9a51e1a43ca971d6fcb70a769593"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
@@ -218,7 +218,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "426cfc371aad7db3eaab4b070f0e65b783d5b6e1dee7ba41ee315885a9848c27"
+hash = "7b434d4e7f3d6e4eaf6c57d1a4b13cb9f08e48321bdbf222f566612614eea7f0"
 
 [[files]]
 file = "config/isxander-main-menu-credits.json"
@@ -662,11 +662,6 @@ hash = "d53b229a5588d33a8dac8682cba4371b22b2cbe2541c7129506cfbd44daaf6f8"
 metafile = true
 
 [[files]]
-file = "mods/controlify.pw.toml"
-hash = "b3898c4d332c5c929079aac6a5eb86737ccc0a70ae04e6bebf2d46423603800a"
-metafile = true
-
-[[files]]
 file = "mods/controlling.pw.toml"
 hash = "d8e2eb843f684b6abe48010c4ebf3e1300bd0fe9a4132e2744757d850171f4b7"
 metafile = true
@@ -975,7 +970,7 @@ metafile = true
 
 [[files]]
 file = "servers.dat"
-hash = "49d91c74046d56e439606c3c167d3a0adb75e8376e83a00395f4ba8fe12183c1"
+hash = "789f23f67417c1d9acbbeeec86245bdbcf32e2d5bbf67b1e8407da9d2a56f5a1"
 preserve = true
 
 [[files]]
