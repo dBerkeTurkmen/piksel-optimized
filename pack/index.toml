@@ -550,7 +550,7 @@ hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
 
 [[files]]
 file = "config/viafabricplus/settings.json"
-hash = "d980071477c6668a81d286dd54722b708ce36239924fc2073f822f1b493eb92d"
+hash = "9010974ddbc0ea522c445f604aec71018770756eb119d61873abbf54991377ef"
 
 [[files]]
 file = "config/viafabricplus/viaaprilfools.yml"
@@ -590,7 +590,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "mods/agent-client-0.1.0+26.4.jar"
-hash = "27eab446d776985470f754fd59d592c39fda5b091f427fcf65e9ede139654a1f"
+hash = "811d5ee40dc1f8dd97679875e59b05430d86d58b41299004f5dc2c95f09f8b5f"
 
 [[files]]
 file = "mods/animaticarefabricated.pw.toml"
@@ -798,7 +798,7 @@ metafile = true
 
 [[files]]
 file = "mods/server-browser-0.1.0+26.4.jar"
-hash = "c41b8b9322632961d5931a49f3a8280872b11f17db777fe78b1a4cee756684e4"
+hash = "bdf2646e61cd69fd2e7738c7d13832466af802f803948a2d90e5c242501f0711"
 
 [[files]]
 file = "mods/shulkerboxtooltip.pw.toml"
@@ -876,7 +876,7 @@ metafile = true
 
 [[files]]
 file = "servers.dat"
-hash = "8a96ef872491b93d547c5cd4a2f509395d7a5e8d77a68b5e2c2d630f872e606c"
+hash = "87b71adcc5df15b5fcbad2d68ce8207ca8abada42984f36b9b303d2912225825"
 preserve = true
 
 [[files]]

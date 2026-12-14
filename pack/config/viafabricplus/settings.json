@@ -34,6 +34,8 @@
     "disable_sequencing": true
   },
   "selected_protocol_version": "26.4",
-  "favorite_protocol_versions": [],
+  "favorite_protocol_versions": [
+    "Auto Detect (1.7+ servers)"
+  ],
   "native_protocol_version": "26.4"
 }
