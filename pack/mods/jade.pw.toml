@@ -1,13 +1,13 @@
 name = "Jade 🔍"
-filename = "Jade-1.21.11-Fabric-21.1.6.jar"
+filename = "Jade-mc26.4-Fabric-26.4.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/nvQzSEkH/versions/swJhAyak/Jade-1.21.11-Fabric-21.1.6.jar"
+url = "https://cdn.modrinth.com/data/nvQzSEkH/versions/b5M4b86v/Jade-mc26.4-Fabric-26.4.1.jar"
 hash-format = "sha512"
-hash = "6dee10effa6d68c822c59b7704f5506fe674c50d6195da25171641decfa684dc4f14d919656f768fe8fc39003c6193126cb05bb59eed8a1a2bd354dc53875e6d"
+hash = "e382354d7677493781267f7bfcc79337166c5df4d90ad375a10c27f84aab7af9ce203a12a012c7f18867f1b5b5239bdf7e16a72f3f5cab040b659d1f431904c3"
 
 [update]
 [update.modrinth]
 mod-id = "nvQzSEkH"
-version = "swJhAyak"
+version = "b5M4b86v"

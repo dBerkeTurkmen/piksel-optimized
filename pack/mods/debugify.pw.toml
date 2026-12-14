@@ -1,13 +1,13 @@
 name = "Debugify"
-filename = "debugify-1.21.11+1.2.jar"
+filename = "debugify-26.4.0.0.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/QwxR6Gcd/versions/eY6cliLn/debugify-1.21.11%2B1.2.jar"
+url = "https://cdn.modrinth.com/data/QwxR6Gcd/versions/W6ExzkPe/debugify-26.4.0.0.jar"
 hash-format = "sha512"
-hash = "763d64b7ae392e19384fbc5d70cfd48f6444d49ef38a43174c98406e741b305eff0bbe35652364b68a4ae489dfb376f919e9c963117633261bcd18a7f214ff74"
+hash = "541a857a7c30effc2cede839c8ddea2162b5140bf4e58c866c88400767c344314b5abad60ea050d0f6e7969bae66a07734f55b4125c40685fc170603f0c4e04f"
 
 [update]
 [update.modrinth]
 mod-id = "QwxR6Gcd"
-version = "eY6cliLn"
+version = "W6ExzkPe"

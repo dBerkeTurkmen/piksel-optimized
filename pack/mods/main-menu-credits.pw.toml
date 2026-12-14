@@ -1,13 +1,13 @@
 name = "Main Menu Credits"
-filename = "main-menu-credits-1.2.0.jar"
+filename = "main-menu-credits-1.4.1+26.4-universal.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/qJDfP7WN/versions/eUN0SbET/main-menu-credits-1.2.0.jar"
+url = "https://cdn.modrinth.com/data/qJDfP7WN/versions/eIJE6G6H/main-menu-credits-1.4.1%2B26.4-universal.jar"
 hash-format = "sha512"
-hash = "fb12dd676a080691c78a701721520de1469d53e702710b21ca8eead54d56936e6b3a39b1003e022090de40d650239d547c81031cb4b8a8ab619e56b98cd92c2c"
+hash = "e7dbf4b0b736d479eddb19f3616888a07c8d8d3d1f182469f010a228dec9095d463e479327bcceadd8ac541550c90f3572be13d8ba9bf42fa5691958ea5912d4"
 
 [update]
 [update.modrinth]
 mod-id = "qJDfP7WN"
-version = "eUN0SbET"
+version = "eIJE6G6H"

@@ -42,7 +42,8 @@
     "enableAccessibilityPlugin": false,
     "textBackgroundOpacity": 0.0,
     "flipMainHand": false,
-    "narrateKeys": false
+    "narrateKeys": false,
+    "alwaysListMode": false
   },
   "plugin": {
     "minecraft": {
@@ -134,7 +135,8 @@
     "themesHash": -825076755,
     "usersHash": [
       1182916968,
-      1876302602
+      1876302602,
+      270943196
     ]
   }
 }

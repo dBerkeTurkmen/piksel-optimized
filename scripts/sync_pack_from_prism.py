@@ -105,7 +105,7 @@ def sync_config_and_options(game_folder: Path) -> None:
 
 
 def main() -> int:
-    instance_name = sys.argv[1] if len(sys.argv) > 1 else "Piksel Optimized 1.21.11"
+    instance_name = sys.argv[1] if len(sys.argv) > 1 else "Piksel Optimized"
     game_folder = PRISM_INSTANCES / instance_name / "minecraft"
     sync_content_folders(game_folder)
     sync_config_and_options(game_folder)

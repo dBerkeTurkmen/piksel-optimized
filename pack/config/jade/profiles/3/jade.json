@@ -40,7 +40,8 @@
     "enableAccessibilityPlugin": false,
     "textBackgroundOpacity": 0.0,
     "flipMainHand": false,
-    "narrateKeys": false
+    "narrateKeys": false,
+    "alwaysListMode": false
   },
   "plugin": {
     "minecraft": {

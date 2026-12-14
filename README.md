@@ -1,6 +1,8 @@
 # Piksel Optimized
 
-Minecraft 1.21.11 Fabric performance and visuals modpack, based on Fabulously Optimized.
+Minecraft 26.4 Fabric performance and visuals modpack, based on Fabulously Optimized. ViaFabricPlus is included, so you can also join servers on older versions.
+
+**Moved from 1.21.11 to 26.4 on 2026-12-14.** If you imported the pack before that, the old instance no longer starts: delete it in Prism and import the zip again (step 2 below).
 
 ## Install (Prism Launcher)
 
