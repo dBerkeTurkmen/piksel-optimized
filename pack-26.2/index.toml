@@ -489,6 +489,11 @@ hash = "14b47b9317d0db5efd788781d6d2d5313c5e63e077146fe1f9c634033f49ad30"
 metafile = true
 
 [[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "902930d43f421dd4abc148afa6766f1ca76a1df960953532be37a9b8c1c2cea7"
+metafile = true
+
+[[files]]
 file = "mods/fastquit.pw.toml"
 hash = "57dcec4d226345a506ebcc889093e37ac6da9b0c94394275d962fb7df1f7f649"
 metafile = true
