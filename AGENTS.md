@@ -5,7 +5,7 @@ The Piksel Optimized client modpack (Minecraft 26.4, Fabric; moved from 1.21.11 
 - Memory from earlier sessions: `C:\hq\agent-vault\memory\piksel-optimized\MEMORY.md`. Source mods (server-browser, piksel-optimized, agent-client) live in the private `project-smp` repo under `tools/`.
 
 ## Commands
-- Update the pack: change the owner's Prism instance "Piksel Optimized", then `python scripts/sync_pack_from_prism.py`, bump `version` in `pack/pack.toml`, `cd pack && packwiz refresh`, commit, push. Pushing to `main` ships to every player at their next launch.
+- Update the pack: change the owner's Prism instance "Piksel Optimized 26.4" (since 2026-12-16 the owner's "Piksel Optimized" runs 1.21.11 and must not be synced into this 26.4 pack), then `python scripts/sync_pack_from_prism.py`, bump `version` in `pack/pack.toml`, `cd pack && packwiz refresh`, commit, push. Pushing to `main` ships to every player at their next launch.
 - packwiz: `go install github.com/packwiz/packwiz@latest` (lands in `~/go/bin`).
 - `python scripts/build_prism_import_zip.py` rebuilds the import zip; only needed when the instance settings or Fabric/Minecraft version change (packwiz does not update Prism components).
 
