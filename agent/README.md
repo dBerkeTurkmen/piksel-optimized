@@ -67,7 +67,7 @@ npm run server -- setup | start | stop | reset    # a local vanilla test server
 ## Build
 
 ```sh
-./gradlew -p agent/mod build             # 26.4; other 26.x: -PminecraftVersion=26.3 -PfabricApiVersion=0.169.0+26.3
+./gradlew -p agent/mod build             # 26.4; other 26.x: -PminecraftVersion=26.3 -PfabricApiVersion=0.169.4+26.3
 ./gradlew -p agent/mod-1.21.11 build
 cd agent/mcp && npm install && npm test
 ```
