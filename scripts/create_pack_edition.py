@@ -22,6 +22,9 @@ SOURCE_PACKS = (REPOSITORY_ROOT / "pack", REPOSITORY_ROOT / "pack-1.21.11")
 FABRIC_API_PROJECT = "P7dR8mSH"
 # Our own mods: Gradle project folder -> jar name prefix.
 OWN_MODS = {"mod": "piksel-optimized", "agent/mod": "piksel-agent"}
+# (release, Modrinth project id) -> version number to take instead of the newest. Sodium 0.9.4's backports to
+# 26.1.2 and 26.2 break Iris <= 1.11.4 and Better Block Entities <= 1.3.9, the newest those releases have.
+PINNED_VERSIONS = {("26.2", "AANobbMI"): "mc26.2-0.9.2-fabric", ("26.1.2", "AANobbMI"): "mc26.1.2-0.9.2-fabric"}
 
 
 def modrinth_projects_by_folder() -> dict[str, dict[str, str]]:
@@ -40,6 +43,9 @@ def newest_build(project_id: str, release: str, folder: str) -> dict | None:
     if folder == "mods":
         query["loaders"] = json.dumps(["fabric"])
     versions = modrinth_get(f"/project/{project_id}/version?" + urllib.parse.urlencode(query))
+    pinned = PINNED_VERSIONS.get((release, project_id))
+    if pinned is not None:
+        return next(version for version in versions if version["version_number"] == pinned)
     stable = [version for version in versions if version["version_type"] == "release"]
     return (stable or versions or [None])[0]
 
