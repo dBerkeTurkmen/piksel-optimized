@@ -33,9 +33,10 @@
     "dont_create_packet_error_crash_reports": true,
     "disable_sequencing": true
   },
-  "selected_protocol_version": "26.4",
+  "selected_protocol_version": "1.21-1.21.1",
   "favorite_protocol_versions": [
-    "Auto Detect (1.7+ servers)"
+    "Auto Detect (1.7+ servers)",
+    "1.21-1.21.1"
   ],
   "native_protocol_version": "26.4"
 }

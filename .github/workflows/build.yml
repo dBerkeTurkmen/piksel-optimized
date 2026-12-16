@@ -1,0 +1,42 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  mods:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        module: [mod, mod-1.21.11, agent/mod, agent/mod-1.21.11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: |
+            21
+            25
+      - uses: gradle/actions/setup-gradle@v4
+      - run: ./gradlew -p ${{ matrix.module }} build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jar-${{ strategy.job-index }}
+          path: ${{ matrix.module }}/build/libs/*.jar
+
+  node:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        package: [agent/mcp, agent/cli]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci && npm run typecheck && npm test
+        working-directory: ${{ matrix.package }}

@@ -1,0 +1,21 @@
+name: Server list report
+description: A server is missing, in the wrong region, or flagged wrongly.
+labels: [server-list]
+body:
+  - type: input
+    id: address
+    attributes:
+      label: Server address
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong
+      options: [Missing from the list, Wrong region, Flagged as a scam or fake but it is fine, A scam or fake server that is not flagged, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details

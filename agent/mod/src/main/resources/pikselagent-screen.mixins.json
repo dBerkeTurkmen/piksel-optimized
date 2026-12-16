@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "com.pikselblok.pikselagent.screen.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["HudAccessor"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

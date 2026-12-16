@@ -6,6 +6,7 @@
     "displayEntities": true,
     "displayBosses": true,
     "displayMode": "TOGGLE",
+    "displayDelay": 0.0,
     "fluidMode": "ANY",
     "perspectiveMode": "CAMERA",
     "extendedReach": 0.0,

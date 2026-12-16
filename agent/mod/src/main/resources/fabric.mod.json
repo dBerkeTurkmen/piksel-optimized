@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "piksel-agent",
+  "version": "${version}",
+  "name": "Piksel Agent",
+  "description": "Lets an AI assistant see and play Minecraft through a local, token-protected API and MCP: game state, chat, inventory, world, events, macros and pathfinding. Listens on 127.0.0.1 only.",
+  "authors": [
+    "Piksel Blok"
+  ],
+  "contact": {
+    "homepage": "https://github.com/dBerkeTurkmen/piksel-optimized",
+    "sources": "https://github.com/dBerkeTurkmen/piksel-optimized",
+    "issues": "https://github.com/dBerkeTurkmen/piksel-optimized/issues"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.pikselblok.pikselagent.AgentClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~${minecraftVersion}",
+    "fabric-api": "*",
+    "java": ">=25"
+  },
+  "mixins": [
+    "pikselagent-core.mixins.json",
+    "pikselagent-packets.mixins.json",
+    "pikselagent-events.mixins.json",
+    "pikselagent-server.mixins.json",
+    "pikselagent-world.mixins.json",
+    "pikselagent-inventory.mixins.json",
+    "pikselagent-screen.mixins.json",
+    "pikselagent-macro.mixins.json",
+    "pikselagent-pathfinding.mixins.json",
+    "pikselagent-camera.mixins.json"
+  ]
+}

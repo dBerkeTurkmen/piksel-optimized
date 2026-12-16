@@ -1,0 +1,30 @@
+name: Bug report
+description: Something does not work in the pack or one of the mods.
+labels: [bug]
+body:
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options: ["26.4", "1.21.11"]
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part
+      options: [The pack, Server browser (Piksel Optimized mod), Piksel Agent, Not sure]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Drag `logs/latest.log` from the instance folder here (Prism → right-click the instance → Folder).

@@ -1,8 +1,8 @@
-"""Bundle the agent-client MCP bridge into mcp/piksel-minecraft-mcp.tgz, runnable with npx from a URL.
+"""Bundle the Piksel Agent MCP bridge into mcp/piksel-agent-mcp.tgz, runnable with npx from a URL.
 
 usage: python scripts/build_mcp_bridge.py
 
-The bridge source lives in the private project-smp repo (tools/agent-client-mcp). esbuild bundles it
+The bridge source is agent/mcp. esbuild bundles it
 with its dependencies into one ESM file, so the npm tarball has no dependencies to install and
 runs on any Node 20+. Node refuses to strip TypeScript types inside node_modules, so shipping the
 .ts sources as they are would not work through npx.
@@ -15,10 +15,10 @@ import tempfile
 from pathlib import Path
 
 REPOSITORY_ROOT = Path(__file__).resolve().parent.parent
-BRIDGE_SOURCE = Path("C:/hq/projects/project-smp/tools/agent-client-mcp")
-OUTPUT_TARBALL = REPOSITORY_ROOT / "mcp" / "piksel-minecraft-mcp.tgz"
-PACKAGE_NAME = "piksel-minecraft-mcp"
-PACKAGE_VERSION = "0.1.0"
+BRIDGE_SOURCE = REPOSITORY_ROOT / "agent" / "mcp"
+OUTPUT_TARBALL = REPOSITORY_ROOT / "mcp" / "piksel-agent-mcp.tgz"
+PACKAGE_NAME = "piksel-agent-mcp"
+PACKAGE_VERSION = "0.2.0"
 
 
 def run(command: list[str], folder: Path) -> str:
@@ -51,11 +51,11 @@ await build({{
         package = {
             "name": PACKAGE_NAME,
             "version": PACKAGE_VERSION,
-            "description": "MCP server that lets an AI assistant see and control a Piksel Optimized Minecraft client.",
+            "description": "Piksel Agent MCP server: lets an AI assistant see and play Minecraft through the Piksel Agent mod.",
             "bin": {PACKAGE_NAME: "server.mjs"},
             "files": ["server.mjs"],
             "engines": {"node": ">=20"},
-            "license": "UNLICENSED",
+            "license": "PolyForm-Noncommercial-1.0.0",
         }
         (package_folder / "package.json").write_text(json.dumps(package, indent=2) + "\n", encoding="utf-8")
         tarball_name = run(["npm", "pack", "--silent"], package_folder).splitlines()[-1]

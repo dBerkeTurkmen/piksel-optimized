@@ -1,6 +1,6 @@
-"""Rebuild pack/ from the owner's Prism instance, then refresh the packwiz index.
+"""Rebuild one pack folder from the owner's Prism instance, then refresh its packwiz index.
 
-usage: python scripts/sync_pack_from_prism.py ["<Prism instance folder name>"]
+usage: python scripts/sync_pack_from_prism.py 26.4|1.21.11
 
 Mods found on Modrinth become .pw.toml references (downloaded by packwiz-installer on the player's
 machine); everything else (our own jars, FO placeholder files) is copied into pack/ as is.
@@ -16,13 +16,23 @@ import urllib.request
 from pathlib import Path
 
 REPOSITORY_ROOT = Path(__file__).resolve().parent.parent
-PACK_FOLDER = REPOSITORY_ROOT / "pack"
+# Edition -> (owner's Prism instance, pack folder). 26.4 keeps pack/: already imported instances fetch pack/pack.toml.
+EDITIONS = {
+    "26.4": ("Piksel Optimized 26.4", REPOSITORY_ROOT / "pack"),
+    "1.21.11": ("Piksel Optimized", REPOSITORY_ROOT / "pack-1.21.11"),
+}
 PRISM_INSTANCES = Path.home() / "AppData/Roaming/PrismLauncher/instances"
 SHARED_SERVER_LIST = Path.home() / ".pikselblok/shared-server-list/servers.dat"
 PACKWIZ = Path.home() / "go/bin/packwiz.exe"
 CONTENT_FOLDERS = ("mods", "resourcepacks", "shaderpacks")
-# Per-server/per-world minihud data from the owner's own play: never shipped.
-EXCLUDED_CONFIG_FOLDERS = ("minihud",)
+# Configs left behind by mods the owner removed (2026-12-14/16: never add these mods back), minihud's per-server
+# data from the owner's own play, caches, and resourceful-config-web.json (holds a generated web-editor password;
+# each install makes its own).
+EXCLUDED_CONFIG_ENTRIES = (
+    "minihud", "minihud.json", "malilib.json", "cape-provider", "durabilitytooltip-common.toml", "held-item-info.json",
+    "controlify", "controlify.json", "e4mc", "freecam.json5", "freecam.toml", ".puzzle_cache",
+    "resourceful-config-web.json",
+)
 USER_AGENT = "piksel-optimized-pack-sync"
 
 
@@ -64,7 +74,7 @@ def write_modrinth_reference(target_folder: Path, project: dict, version: dict, 
     (target_folder / f"{project['slug']}.pw.toml").write_text(reference, encoding="utf-8", newline="\n")
 
 
-def sync_content_folders(game_folder: Path) -> None:
+def sync_content_folders(game_folder: Path, pack_folder: Path) -> None:
     files = [
         path
         for folder in CONTENT_FOLDERS
@@ -77,10 +87,10 @@ def sync_content_folders(game_folder: Path) -> None:
     projects = {project["id"]: project for project in modrinth_get("/projects?ids=" + urllib.parse.quote(json.dumps(project_ids, separators=(",", ":"))))}
 
     for folder in CONTENT_FOLDERS:
-        shutil.rmtree(PACK_FOLDER / folder, ignore_errors=True)
-        (PACK_FOLDER / folder).mkdir(parents=True)
+        shutil.rmtree(pack_folder / folder, ignore_errors=True)
+        (pack_folder / folder).mkdir(parents=True)
     for sha1, path in sha1_to_path.items():
-        target_folder = PACK_FOLDER / path.parent.name
+        target_folder = pack_folder / path.parent.name
         version = versions_by_sha1.get(sha1)
         if version is None:
             shutil.copy2(path, target_folder / path.name)
@@ -89,27 +99,27 @@ def sync_content_folders(game_folder: Path) -> None:
             write_modrinth_reference(target_folder, projects[version["project_id"]], version, sha1)
 
 
-def sync_config_and_options(game_folder: Path) -> None:
-    shutil.rmtree(PACK_FOLDER / "config", ignore_errors=True)
+def sync_config_and_options(game_folder: Path, pack_folder: Path) -> None:
+    shutil.rmtree(pack_folder / "config", ignore_errors=True)
     shutil.copytree(
         game_folder / "config",
-        PACK_FOLDER / "config",
-        ignore=lambda folder, names: [n for n in names if Path(folder) == game_folder / "config" and n in EXCLUDED_CONFIG_FOLDERS],
+        pack_folder / "config",
+        ignore=lambda folder, names: [n for n in names if Path(folder) == game_folder / "config" and n in EXCLUDED_CONFIG_ENTRIES],
     )
     options = (game_folder / "options.txt").read_text(encoding="utf-8").splitlines()
     # pauseOnLostFocus stays false: the agent-client cannot move the player while the game is paused,
     # and the player is usually in the AI chat window, not the game, while an agent drives it.
     options = ["lastServer:" if line.startswith("lastServer:") else line for line in options]
-    (PACK_FOLDER / "options.txt").write_text("\n".join(options) + "\n", encoding="utf-8", newline="\n")
-    shutil.copy2(SHARED_SERVER_LIST, PACK_FOLDER / "servers.dat")
+    (pack_folder / "options.txt").write_text("\n".join(options) + "\n", encoding="utf-8", newline="\n")
+    shutil.copy2(SHARED_SERVER_LIST, pack_folder / "servers.dat")
 
 
 def main() -> int:
-    instance_name = sys.argv[1] if len(sys.argv) > 1 else "Piksel Optimized 26.4"
+    instance_name, pack_folder = EDITIONS[sys.argv[1]]
     game_folder = PRISM_INSTANCES / instance_name / "minecraft"
-    sync_content_folders(game_folder)
-    sync_config_and_options(game_folder)
-    return subprocess.run([str(PACKWIZ), "refresh"], cwd=PACK_FOLDER, check=False).returncode
+    sync_content_folders(game_folder, pack_folder)
+    sync_config_and_options(game_folder, pack_folder)
+    return subprocess.run([str(PACKWIZ), "refresh"], cwd=pack_folder, check=False).returncode
 
 
 if __name__ == "__main__":

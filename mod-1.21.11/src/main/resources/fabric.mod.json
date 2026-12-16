@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "piksel-optimized",
+  "version": "${version}",
+  "name": "Piksel Optimized",
+  "description": "A better multiplayer screen: region tabs, game mode and version filters, scam warnings, player history and live player counts. Also gives the window the Piksel Optimized title and icon.",
+  "authors": [
+    "Piksel Blok"
+  ],
+  "contact": {
+    "homepage": "https://github.com/dBerkeTurkmen/piksel-optimized",
+    "sources": "https://github.com/dBerkeTurkmen/piksel-optimized",
+    "issues": "https://github.com/dBerkeTurkmen/piksel-optimized/issues"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "icon": "assets/piksel-optimized/icon.png",
+  "environment": "client",
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~${minecraftVersion}",
+    "java": ">=21"
+  },
+  "mixins": [
+    "pikseloptimized.mixins.json"
+  ]
+}

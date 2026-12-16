@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "com.pikselblok.pikseloptimized.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ConnectScreenMixin",
+    "ConnectionMixin",
+    "JoinMultiplayerScreenAccessor",
+    "MinecraftTitleMixin",
+    "OpenServerBrowserMixin",
+    "ServerDataMixin",
+    "ServerListMixin",
+    "WindowIconMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

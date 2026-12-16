@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/.puzzle_cache/mojangstudios.png"
-hash = "27d2a588a33e94aff8cea4ea6090509ab3e10640f980e63dfd317c6b0dcd30df"
-
-[[files]]
 file = "config/BBEConfig.json"
 hash = "e5f2ee57e9f9c0bd81af26c1918ceee988b3d726014c411f439406dc0fe60ef1"
 
@@ -33,36 +29,12 @@ file = "config/bettergrass.json"
 hash = "62f287d4e9c8d9e04e89f28990067251731dfa0d011d9de5591bc6b9728c9901"
 
 [[files]]
-file = "config/cape-provider/config.json"
-hash = "2d2a5ee86f8b103727eed107a13716d82494cb1bf08d1a8aec4efde4d9366bf1"
-
-[[files]]
 file = "config/chat_heads.json5"
 hash = "fa175af7dd30cb6c61460cb097f95fd70be41354d624cba2b75bee8255f661ef"
 
 [[files]]
 file = "config/continuity.json"
 hash = "cabe00d1fd6091202d1180bd86d31bca69a5999a43317c3a77aea94da4f76016"
-
-[[files]]
-file = "config/controlify.json"
-hash = "57234a4642bb571a882178a33d206cd166fdbe727193c351abb41d5d0213578a"
-
-[[files]]
-file = "config/controlify/controlify.json"
-hash = "59e2fa57cf1d579bd5cf3c8fac48ec0ca623412970ff2250011526e09e2c06fd"
-
-[[files]]
-file = "config/controlify/profile-1.json"
-hash = "f3051cdad72a13e4e191fe133f768c588e07a8637e11954b9541f12f0c54a81a"
-
-[[files]]
-file = "config/controlify/profile-1.json.backup"
-hash = "c6751456e8c76c77bdf91f2ead220996c467179539afd04698a0c17427488217"
-
-[[files]]
-file = "config/controlify/profile-1.lock"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/crash_assistant/config.toml"
@@ -149,16 +121,8 @@ file = "config/debugify.json"
 hash = "80297e40e6a26d43bde0fdc33cbc409c138fb83ccdf0dc0f65a40c6c088cdeec"
 
 [[files]]
-file = "config/durabilitytooltip-common.toml"
-hash = "7d38121136311ab3482d5696267255194c30d1afdae991c872e81aefaf1e41a1"
-
-[[files]]
 file = "config/dynamic_fps.json"
 hash = "f773c03c1cce5797e4d4698939ba8a06f421101a0403b8e018c3f3d86e752a45"
-
-[[files]]
-file = "config/e4mc/e4mc.toml"
-hash = "d3236414d0fd31bbc7d361a6b7e239685b7791ae4d2ff4fc554a9bed286a340e"
 
 [[files]]
 file = "config/enchdesc.json"
@@ -182,7 +146,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "1045d74528982bf524c2ed549b582e31b121b5e1560c9be5c51c21cd3f24c6ef"
+hash = "c9a512d6cb3cc7fbaa56e8ce2b48e143bdd4043c379074b729d8f28aa0c0cb30"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
@@ -201,10 +165,6 @@ file = "config/forgeconfigapiport.toml"
 hash = "fed4fba921769f4760c70092ac16c070e274387d1f909ff58399612669f4ef70"
 
 [[files]]
-file = "config/held-item-info.json"
-hash = "d3adbaca40f3bf3353b98ee95f78d6631354b6841d112492b46ff36922980f65"
-
-[[files]]
 file = "config/highlighter.toml"
 hash = "1d0ca575f3f59697b4d0103b85ca5884217458fb7ab9a3023c9daa7ed0e3d9e7"
 
@@ -218,7 +178,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "0f0c04e485155ea390f24a6bfde28465b4d1530af094fffc80c26e7f152315cd"
+hash = "548d12df045da2066935a88f0c53a08993dfaae6d1f627f9b7ef9abea6855784"
 
 [[files]]
 file = "config/isxander-main-menu-credits.json"
@@ -242,19 +202,19 @@ hash = "085ae084a98180d4659ef60f9cf91281152a6e7b74a5a76c53f86e4f8f0d17f9"
 
 [[files]]
 file = "config/jade/jade.json"
-hash = "bcbae1bc951e296f08d30dfe94e3838f9ceaf6b64ddbc372f28b8a691a41dbd2"
+hash = "911fea483d880da34075b40af920478a26685a34320f7d91b52b5dd26ffe7303"
 
 [[files]]
 file = "config/jade/profiles/1/jade.json"
-hash = "8aedf24e483bcde272d3429f5040d5cc32ff1c8a32532e135417c2f557dbf43f"
+hash = "1b87468fdbb7424d0bce33f49d4de0ee215b3118fea6541114d5d3a637471617"
 
 [[files]]
 file = "config/jade/profiles/2/jade.json"
-hash = "157ed069528a1b26aa8d57ea37e8af4a2ace314dc38d89a28c484eafc044a5f4"
+hash = "29cc7f113b32ddcbe7785f990bb10f450b9644647bbc0c80db07608dba15cec3"
 
 [[files]]
 file = "config/jade/profiles/3/jade.json"
-hash = "8312623be6c2e881f3339765e1d50b6ab7c6f9e71f1cca71d67f003b7f5d93a4"
+hash = "780b257d5c511dac7228b327e5cdc4c741edd73d11468f8055bd22eabfc7ed56"
 
 [[files]]
 file = "config/jade/server-plugin-overrides.json"
@@ -277,16 +237,8 @@ file = "config/lithium.properties"
 hash = "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
 
 [[files]]
-file = "config/malilib.json"
-hash = "8d93589378a3ea2b64f6c1d3d3a5e9ec26ecb152f9479d7b01c6e985c15f9462"
-
-[[files]]
 file = "config/midnightlib.json"
 hash = "57b848fb6d7c03b6124297de49b1e4cb169e74db042c74aecf79f035ae2f3980"
-
-[[files]]
-file = "config/minihud.json"
-hash = "c922baa592d57bd74182e0505077afebedfaf1dac7192b2793201a6420d229b4"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
@@ -477,6 +429,10 @@ file = "config/nbtac.txt"
 hash = "ff0b4078328f84330eebd3c3dccc385467aaf968634dcf6fa9f6be02d5910ff8"
 
 [[files]]
+file = "config/piksel-optimized.json"
+hash = "c42c1df1b14f0f38d140850e26ee940b6ac03247046112f363434842e326e62d"
+
+[[files]]
 file = "config/puzzle.json"
 hash = "45ce0f0b227d11ae4e130214c14e7ce0cd78437066e95cb67f5227edda8da561"
 
@@ -489,16 +445,8 @@ file = "config/renice-shot.properties"
 hash = "f5ff731194f66727bfeb75a28a70104fc4687cbc84b69e60c94fe1b7d901f453"
 
 [[files]]
-file = "config/resourceful-config-web.json"
-hash = "d070e99ae29a84353f57d88b38f3d33156c526300dd4b14e583cf0883a560c48"
-
-[[files]]
 file = "config/rrls.toml"
 hash = "3630be880dc7f037238b7e6347201d4f716ffc7e16db0a1498ef2f775cf8f5be"
-
-[[files]]
-file = "config/server-browser.json"
-hash = "e92e9fcd2732c6389d2bfd7a9f5b32f95dd0e7b343d930a661058dae2fac3eb8"
 
 [[files]]
 file = "config/skyboxify.json"
@@ -514,7 +462,7 @@ hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
 
 [[files]]
 file = "config/sodium-fingerprint.json"
-hash = "761f8937389c0317b9eacee55adadf06bcf9c54193346639e21bba7b2061bd5e"
+hash = "1b6e4f2e3877a635beed2e098fa6a3743d479682bd6cf574f4f01ca7ef184dae"
 
 [[files]]
 file = "config/sodium-mixins.properties"
@@ -550,7 +498,7 @@ hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
 
 [[files]]
 file = "config/viafabricplus/settings.json"
-hash = "9010974ddbc0ea522c445f604aec71018770756eb119d61873abbf54991377ef"
+hash = "40b3ffc4163a3dc9df5a439164399930acd805f3fb756abcd19c0433b414eb9b"
 
 [[files]]
 file = "config/viafabricplus/viaaprilfools.yml"
@@ -589,10 +537,6 @@ file = "config/zoomify.json"
 hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
-file = "mods/agent-client-0.1.0+26.4.jar"
-hash = "811d5ee40dc1f8dd97679875e59b05430d86d58b41299004f5dc2c95f09f8b5f"
-
-[[files]]
 file = "mods/animaticarefabricated.pw.toml"
 hash = "e6f1fcbdcbe4da5a0b73e93b40d6a7417e075090d20a377d70b290dde2193d78"
 metafile = true
@@ -615,11 +559,6 @@ metafile = true
 [[files]]
 file = "mods/bettergrassify.pw.toml"
 hash = "57791283291466d626b526aef786019522401efa5cea784a85c22e998463463c"
-metafile = true
-
-[[files]]
-file = "mods/cape-provider.pw.toml"
-hash = "b035518349a988ad49bb4b739ee69cc2437162feb16bf37fb7d8d853a7008258"
 metafile = true
 
 [[files]]
@@ -648,11 +587,6 @@ hash = "e5428f0c5f7182e0a1019679d0279da9a71ea605c2699769304da2312fc58d42"
 metafile = true
 
 [[files]]
-file = "mods/durability-tooltip.pw.toml"
-hash = "328e21e07cbf4c95ea465571eb368e85cd033fedfbbc3f2e2eceb1d28a9f6162"
-metafile = true
-
-[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "8d60af0abac9e71ecfa0867b28cfd3692af49991258792e9ea343ac8c792f9da"
 metafile = true
@@ -669,7 +603,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "15b6d751bf0445f2bc104c7bbb109e6d85c556374ee185f06aec7cef053505be"
+hash = "e0ea022f4821064c5ade34905b55a29c72ab2eba006a7ae2e92d25fe8edb1771"
 metafile = true
 
 [[files]]
@@ -693,11 +627,6 @@ hash = "1d170797a2b6abd065257eb2a4c96b6f496da77b6df6c34ebd556dd8a3add4ab"
 metafile = true
 
 [[files]]
-file = "mods/held-item-info.pw.toml"
-hash = "eb0440b50b67e9440ddd617dc82dd4641339f94cd72b62ee1ad07286f1b8f62c"
-metafile = true
-
-[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "e21b64481b1bd0f3f3760a50fa68bbcb5eb559980c9b881998f7e538c1894fd9"
 metafile = true
@@ -709,12 +638,12 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "0677795c1c3130cf8d9198c399d950d6d354f9bf439048f2ade7b2ab955c3569"
+hash = "3fc80a107b696d4fdf4d9a98ac9ccb80484e6c893031d98fda80884925217ab1"
 metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "0d2e0a2e5d4f98356959799d4cb84f64a95b0cbac955177cba563d2c6e18533c"
+hash = "faa9132f27c7b0aad997816100016a48757c6e2ee41d56dff44152602b38c505"
 metafile = true
 
 [[files]]
@@ -730,16 +659,6 @@ metafile = true
 [[files]]
 file = "mods/main-menu-credits.pw.toml"
 hash = "15f3c33b7285118a6e49b1e000794ce45a758f8bd96fee0197cf7ebe2edfb4d4"
-metafile = true
-
-[[files]]
-file = "mods/malilib.pw.toml"
-hash = "0f6872038c9ce86805e11e07560c9384d5fa7fe5b4c315c48ec0807571b64fc2"
-metafile = true
-
-[[files]]
-file = "mods/minihud.pw.toml"
-hash = "adbed6ebcc73f52622232c95fba95f5d1655dd2d286efef9df242a28ee96eb0e"
 metafile = true
 
 [[files]]
@@ -773,13 +692,12 @@ hash = "f5d8613ced34476638e937165c29cf1639ad3cc5bf94e24b660c79e54e93ba8f"
 metafile = true
 
 [[files]]
-file = "mods/piksel-optimized-1.0.0+26.4.jar"
-hash = "763fecae7a5238aab3fbdbea6882c035648f71e69b2f5415f52ab884f1b4afed"
+file = "mods/piksel-agent-0.2.0+26.4.jar"
+hash = "e3673dea185a91393beabaa9783f692664b6052c180ed1d141c86f6b15a9d552"
 
 [[files]]
-file = "mods/placeholder-api.pw.toml"
-hash = "9ce5ae3c326ff9f13b09cf0d2903dad7af302be2be3764594037a0b1a512b1ec"
-metafile = true
+file = "mods/piksel-optimized-1.1.0+26.4.jar"
+hash = "a8581b8246de2198ce9527e5e9576dcb6ce3c6132b58288d8c31e39c860eabf3"
 
 [[files]]
 file = "mods/prickle.pw.toml"
@@ -797,17 +715,13 @@ hash = "0b7473f1c28d641cb36c5947f26f3bba45dade0efb7d7520a91cef3be89d3612"
 metafile = true
 
 [[files]]
-file = "mods/server-browser-0.1.0+26.4.jar"
-hash = "bdf2646e61cd69fd2e7738c7d13832466af802f803948a2d90e5c242501f0711"
-
-[[files]]
 file = "mods/shulkerboxtooltip.pw.toml"
 hash = "2dd888e3feda3bc0287b80731586dead95b632fe3431c663ee6fa651134779ea"
 metafile = true
 
 [[files]]
 file = "mods/skyboxify.pw.toml"
-hash = "92220492f807d45d81323d19ec4d64623896e194e03b1bf81dbb622df3ceacfa"
+hash = "8320ed5f118633df7dc5b37adb93383a7ee459dca4d78048ea062658eac7d2a1"
 metafile = true
 
 [[files]]
@@ -828,11 +742,6 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "52f2bab05838cccf5be3af72a0fa7279ae492836a1ea22cad702f2474f941fda"
-metafile = true
-
-[[files]]
-file = "mods/supermartijn642s-config-lib.pw.toml"
-hash = "270bf41fa1fb1fffc58f2ba4e97142a1865c9446ac17085f29e5a1f039401642"
 metafile = true
 
 [[files]]
@@ -876,7 +785,7 @@ metafile = true
 
 [[files]]
 file = "servers.dat"
-hash = "b82a9248f961c61c8117aec9163924a6d9b8210948ae9eca28c0298b07e63ac6"
+hash = "ae5d90b0a7e8519444ec25212c42bdc96309eefcdcbe4b151513986423b16e09"
 preserve = true
 
 [[files]]

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "com.pikselblok.pikselagent.camera.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["CameraSoundEngineMixin", "CameraWindowMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

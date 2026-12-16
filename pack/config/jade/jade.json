@@ -7,6 +7,7 @@
     "displayEntities": true,
     "displayBosses": true,
     "displayMode": "TOGGLE",
+    "displayDelay": 0.0,
     "fluidMode": "ANY",
     "perspectiveMode": "CAMERA",
     "extendedReach": 0.0,
@@ -136,7 +137,8 @@
     "usersHash": [
       1182916968,
       1876302602,
-      270943196
+      270943196,
+      2083455220
     ]
   }
 }

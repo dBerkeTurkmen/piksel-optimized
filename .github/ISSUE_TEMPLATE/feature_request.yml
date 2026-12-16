@@ -1,0 +1,11 @@
+name: Idea or mod request
+description: Suggest a feature or a mod for the pack.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What should change, and why would players want it? For a mod, add its Modrinth link.
+    validations:
+      required: true

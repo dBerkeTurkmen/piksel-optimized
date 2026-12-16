@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "com.pikselblok.pikselagent.server.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["BossHealthOverlayAccessor", "PlayerTabOverlayAccessor"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

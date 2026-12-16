@@ -1,0 +1,17 @@
+{
+  "brands": {
+    "donutsmp": ["donutsmp.net"],
+    "hypixel": ["hypixel.net"],
+    "2b2t": ["2b2t.org"],
+    "cubecraft": ["cubecraft.net"],
+    "minemen": ["minemen.club"],
+    "wynncraft": ["wynncraft.com"],
+    "manacube": ["manacube.com", "manacube.net"],
+    "pikanetwork": ["pika-network.net"]
+  },
+  "servers": {
+    "hypixel.net": {"category": "GLOBAL", "modes": ["SKYBLOCK", "BEDWARS", "SKYWARS", "MINIGAMES"]},
+    "donutsmp.net": {"category": "GLOBAL", "modes": ["SURVIVAL"]},
+    "2b2t.org": {"category": "GLOBAL", "modes": ["ANARCHY"]}
+  }
+}

@@ -1,1 +1,7 @@
 prism/packwiz-installer-bootstrap.jar
+build/
+.gradle/
+.kotlin/
+run/
+node_modules/
+__pycache__/

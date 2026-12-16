@@ -1,0 +1,21 @@
+{
+  "name": "piksel-agent-cli",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "server": "node src/server/serverCli.ts",
+    "program": "node src/programs/programCli.ts",
+    "play": "node src/play/playCli.ts",
+    "say": "node src/play/sayCli.ts",
+    "typecheck": "tsc",
+    "test": "node --test test/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}

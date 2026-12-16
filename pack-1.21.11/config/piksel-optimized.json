@@ -1,0 +1,16 @@
+{
+  "tab": "REGION",
+  "region": "TURKEY",
+  "sort": "PLAYERS",
+  "hideOffline": false,
+  "hideFull": false,
+  "onlyJoinable": false,
+  "showSuspicious": false,
+  "compactRows": false,
+  "categoryOverrides": {},
+  "favorites": [],
+  "recentlyPlayed": [
+    "localhost",
+    "play.craftlitus.net"
+  ]
+}
