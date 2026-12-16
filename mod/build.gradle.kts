@@ -41,7 +41,9 @@ dependencies {
     implementation("net.fabricmc:fabric-loader:0.20.1")
     implementation("net.fabricmc.fabric-api:fabric-api:$fabricApiVersion")
     // Optional at runtime: only ViaFabricPlusBridge touches these, behind FabricLoader.isModLoaded("viafabricplus").
-    compileOnly("com.viaversion:viafabricplus-api:5.2.0") { isTransitive = false }
+    // 26.1.2 has only ViaFabricPlus 4.5, whose API lacks ViaFabricPlus.api(); its bridge copy needs that API.
+    val viaFabricPlusApiVersion = if (minecraftVersion == "26.1.2") "4.5.6" else "5.2.0"
+    compileOnly("com.viaversion:viafabricplus-api:$viaFabricPlusApiVersion") { isTransitive = false }
     compileOnly("com.viaversion:viaversion-api:5.13.0") { isTransitive = false }
     testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter")
