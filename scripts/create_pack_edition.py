@@ -23,8 +23,17 @@ FABRIC_API_PROJECT = "P7dR8mSH"
 # Our own mods: Gradle project folder -> jar name prefix.
 OWN_MODS = {"mod": "piksel-optimized", "agent/mod": "piksel-agent"}
 # (release, Modrinth project id) -> version number to take instead of the newest. Sodium 0.9.4's backports to
-# 26.1.2 and 26.2 break Iris <= 1.11.4 and Better Block Entities <= 1.3.9, the newest those releases have.
-PINNED_VERSIONS = {("26.2", "AANobbMI"): "mc26.2-0.9.2-fabric", ("26.1.2", "AANobbMI"): "mc26.1.2-0.9.2-fabric"}
+# 26.1.2 and 26.2 break Iris <= 1.11.4 and Better Block Entities <= 1.3.9, the newest those releases have, so those
+# get Sodium 0.9.2 and the last Sodium Extra and Reese's Sodium Options builds that require exactly 0.9.2.
+SODIUM, SODIUM_EXTRA, REESES_SODIUM_OPTIONS = "AANobbMI", "PtjYWJkn", "Bh37bMuy"
+PINNED_VERSIONS = {
+    ("26.2", SODIUM): "mc26.2-0.9.2-fabric",
+    ("26.2", SODIUM_EXTRA): "mc26.2-0.9.5+fabric",
+    ("26.2", REESES_SODIUM_OPTIONS): "mc26.2-2.2.6+fabric",
+    ("26.1.2", SODIUM): "mc26.1.2-0.9.2-fabric",
+    ("26.1.2", SODIUM_EXTRA): "mc26.1.2-0.9.5+fabric",
+    ("26.1.2", REESES_SODIUM_OPTIONS): "mc26.1.2-2.2.6+fabric",
+}
 
 
 def modrinth_projects_by_folder() -> dict[str, dict[str, str]]:
