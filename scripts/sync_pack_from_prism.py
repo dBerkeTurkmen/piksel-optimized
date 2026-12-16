@@ -1,6 +1,6 @@
 """Rebuild one pack folder from the owner's Prism instance, then refresh its packwiz index.
 
-usage: python scripts/sync_pack_from_prism.py 26.4|1.21.11
+usage: python scripts/sync_pack_from_prism.py 26.4|26.3|26.2|26.1.2|1.21.11
 
 Mods found on Modrinth become .pw.toml references (downloaded by packwiz-installer on the player's
 machine); everything else (our own jars, FO placeholder files) is copied into pack/ as is.
@@ -20,6 +20,9 @@ REPOSITORY_ROOT = Path(__file__).resolve().parent.parent
 EDITIONS = {
     "26.4": ("Piksel Optimized 26.4", REPOSITORY_ROOT / "pack"),
     "1.21.11": ("Piksel Optimized", REPOSITORY_ROOT / "pack-1.21.11"),
+    "26.3": ("Piksel Optimized 26.3", REPOSITORY_ROOT / "pack-26.3"),
+    "26.2": ("Piksel Optimized 26.2", REPOSITORY_ROOT / "pack-26.2"),
+    "26.1.2": ("Piksel Optimized 26.1.2", REPOSITORY_ROOT / "pack-26.1.2"),
 }
 PRISM_INSTANCES = Path.home() / "AppData/Roaming/PrismLauncher/instances"
 SHARED_SERVER_LIST = Path.home() / ".pikselblok/shared-server-list/servers.dat"

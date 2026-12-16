@@ -1,4 +1,4 @@
-# Push a tag like v2.1.0 to publish the four jars and one .mrpack per edition as a GitHub release.
+# Push a tag like v2.1.0 to publish the mod jars and one .mrpack per edition as a GitHub release.
 name: Release
 
 on:
@@ -24,12 +24,20 @@ jobs:
         with:
           go-version: stable
       - run: |
-          for module in mod mod-1.21.11 agent/mod agent/mod-1.21.11; do ./gradlew -p "$module" build; done
-          go install github.com/packwiz/packwiz@latest
           mkdir dist
-          cp mod/build/libs/*.jar mod-1.21.11/build/libs/*.jar agent/mod/build/libs/*.jar agent/mod-1.21.11/build/libs/*.jar dist/
+          for module in mod mod-1.21.11 agent/mod agent/mod-1.21.11; do ./gradlew -p "$module" build && cp "$module"/build/libs/*.jar dist/; done
+          # The older 26.x editions: same projects, other release; each build replaces build/libs.
+          for release in 26.3:0.169.4+26.3 26.2:0.161.2+26.2 26.1.2:0.155.5+26.1.2; do
+            for module in mod agent/mod; do
+              ./gradlew -p "$module" clean build -PminecraftVersion="${release%%:*}" -PfabricApiVersion="${release#*:}"
+              cp "$module"/build/libs/*.jar dist/
+            done
+          done
+          go install github.com/packwiz/packwiz@latest
           (cd pack && ~/go/bin/packwiz mr export -o "../dist/Piksel-Optimized-26.4-${GITHUB_REF_NAME}.mrpack")
-          (cd pack-1.21.11 && ~/go/bin/packwiz mr export -o "../dist/Piksel-Optimized-1.21.11-${GITHUB_REF_NAME}.mrpack")
+          for edition in 26.3 26.2 26.1.2 1.21.11; do
+            (cd "pack-$edition" && ~/go/bin/packwiz mr export -o "../dist/Piksel-Optimized-$edition-${GITHUB_REF_NAME}.mrpack")
+          done
           gh release create "$GITHUB_REF_NAME" dist/* --title "Piksel Optimized $GITHUB_REF_NAME" --generate-notes
         env:
           GH_TOKEN: ${{ github.token }}

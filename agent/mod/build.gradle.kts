@@ -15,6 +15,28 @@ val minecraftVersion = providers.gradleProperty("minecraftVersion").getOrElse("2
 val fabricApiVersion = providers.gradleProperty("fabricApiVersion").getOrElse("0.169.4+26.4")
 version = "0.2.0+$minecraftVersion"
 
+// Classes whose API differs on an older 26.x release live under versions/<release>/java and replace the same
+// file of src/main/java. An older release also takes the copies of every newer listed release it has no copy
+// of itself (26.2 uses 26.3's copy unless versions/26.2 has one), since most API changes landed only once.
+// Copied into build/ rather than excluded: a source set exclude would also drop the replacement.
+val overlayReleases = listOf("26.1.2", "26.2", "26.3")
+val overlayIndex = overlayReleases.indexOf(minecraftVersion)
+val overlayDirectories = (if (overlayIndex < 0) emptyList() else overlayReleases.drop(overlayIndex))
+    .map { file("versions/$it/java") }
+    .filter { it.isDirectory }
+if (overlayDirectories.isNotEmpty()) {
+    val overlaySources = tasks.register<Sync>("syncOverlaySources") {
+        duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+        // First copy wins, so the oldest matching release comes first and src/main/java last.
+        overlayDirectories.forEach { from(it) }
+        from("src/main/java")
+        into(layout.buildDirectory.dir("overlaySources"))
+    }
+    sourceSets.main {
+        java.setSrcDirs(listOf(overlaySources))
+    }
+}
+
 dependencies {
     minecraft("com.mojang:minecraft:$minecraftVersion")
     implementation("net.fabricmc:fabric-loader:0.20.1")

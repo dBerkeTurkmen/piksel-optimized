@@ -1,0 +1,13 @@
+name = "Iceberg"
+filename = "Iceberg-26.1.2-fabric-1.4.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/5faXoLqX/versions/UujfCDsB/Iceberg-26.1.2-fabric-1.4.1.2.jar"
+hash-format = "sha512"
+hash = "6e5b4c9d5ee2b2a372709a2cd233206f792fb51fc5c6aa138da03f0f955185c2e227c58284fe6115ee8085ab37066532e52eff66a2b8a6b2ef1fbf57cf217a4a"
+
+[update]
+[update.modrinth]
+mod-id = "5faXoLqX"
+version = "UujfCDsB"

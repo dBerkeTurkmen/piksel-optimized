@@ -1,0 +1,13 @@
+name = "OptiGUI"
+filename = "optigui-2.3.0-beta.11+26.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/JuksLGBQ/versions/r0vqPhse/optigui-2.3.0-beta.11%2B26.2.jar"
+hash-format = "sha512"
+hash = "e63075dfc7f13e642fc25455668f4cef07991c387f733718d44f2d515af93aab0fc64b767f791426f494242b12a14aa8173acc3033cda395201e60bceffc60fd"
+
+[update]
+[update.modrinth]
+mod-id = "JuksLGBQ"
+version = "r0vqPhse"

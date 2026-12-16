@@ -1,0 +1,8 @@
+AO=true
+LIGHT_SHAFT=true
+SHADOW=true
+SHADOW_COLOR=true
+SHADOW_FILTER=true
+shadowMapResolution=3072
+shadowDistance=512.0
+TAA=true

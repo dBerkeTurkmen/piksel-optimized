@@ -1,0 +1,13 @@
+name = "Piksel Optimized"
+author = "Piksel Blok"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "e47b1fb3bd37f74017e882a12662afb6654c64c84247409c251bf0036c596c2f"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"

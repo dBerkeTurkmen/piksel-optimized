@@ -1,0 +1,42 @@
+{
+  "general": {
+    "multiplayer_screen_button_orientation": "RIGHT_TOP",
+    "add_server_screen_button_orientation": "RIGHT_TOP",
+    "direct_connect_screen_button_orientation": "RIGHT_TOP",
+    "filter_creative_tabs": "VANILLA_AND_MODDED",
+    "save_selected_protocol_version": true,
+    "show_advertised_server_version": true,
+    "ignore_packet_translation_errors": "KICK",
+    "load_skins_and_skulls_in_legacy_versions": true,
+    "beta_craft_authentication": true
+  },
+  "visual": {
+    "hide_download_terrain_screen_transition_effects": false,
+    "force_unicode_font_for_non_ascii_languages": false,
+    "sneak_instantly": false,
+    "enable_legacy_tablist": false,
+    "replace_hurt_sound_with_oof_sound": false,
+    "hide_modern_hud_elements": false,
+    "replace_creative_inventory_with_classic_inventory": false,
+    "old_walking_animation": false,
+    "legacy_pane_outlines": true,
+    "legacy_crop_outlines": true,
+    "disable_server_pinging": true,
+    "allow_item_usage_while_mining": false
+  },
+  "advanced": {
+    "queue_config_packets": true,
+    "print_networking_errors_to_logs": true,
+    "ignore_fabric_sync_errors": false,
+    "filter_non_existing_glyphs": true,
+    "remove_server_description_sanitize": true,
+    "dont_create_packet_error_crash_reports": true,
+    "disable_sequencing": true
+  },
+  "selected_protocol_version": "1.21-1.21.1",
+  "favorite_protocol_versions": [
+    "Auto Detect (1.7+ servers)",
+    "1.21-1.21.1"
+  ],
+  "native_protocol_version": "26.4"
+}

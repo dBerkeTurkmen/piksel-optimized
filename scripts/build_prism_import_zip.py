@@ -1,7 +1,7 @@
 """Build the small Prism instance a player imports once: prism/Piksel-Optimized.zip (26.4) or
 prism/Piksel-Optimized-1.21.11.zip.
 
-usage: python scripts/build_prism_import_zip.py 26.4|1.21.11
+usage: python scripts/build_prism_import_zip.py 26.4|26.3|26.2|26.1.2|1.21.11
 
 The instance holds no mods: its pre-launch command runs packwiz-installer-bootstrap, which syncs
 mods and configs from pack/ on GitHub before every launch, so updates arrive by themselves.
@@ -20,6 +20,9 @@ RAW_MAIN = "https://raw.githubusercontent.com/dBerkeTurkmen/piksel-optimized/mai
 EDITIONS = {
     "26.4": ("Piksel-Optimized.zip", "Piksel Optimized", "pack"),
     "1.21.11": ("Piksel-Optimized-1.21.11.zip", "Piksel Optimized 1.21.11", "pack-1.21.11"),
+    "26.3": ("Piksel-Optimized-26.3.zip", "Piksel Optimized 26.3", "pack-26.3"),
+    "26.2": ("Piksel-Optimized-26.2.zip", "Piksel Optimized 26.2", "pack-26.2"),
+    "26.1.2": ("Piksel-Optimized-26.1.2.zip", "Piksel Optimized 26.1.2", "pack-26.1.2"),
 }
 BOOTSTRAP_URL = "https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"
 BOOTSTRAP_CACHE = REPOSITORY_ROOT / "prism" / "packwiz-installer-bootstrap.jar"
