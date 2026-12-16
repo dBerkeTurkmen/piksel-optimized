@@ -72,6 +72,8 @@ The classic vanilla list is one button away, and removing the mod leaves your `s
 
 ## AI plays Minecraft
 
+<p align="center"><img src="docs/images/agent-demo.gif" width="600" alt="Piksel Agent chops a tree and crafts a crafting table on its own"></p>
+
 Piksel Agent gives an AI assistant eyes and hands in your game through [MCP](https://modelcontextprotocol.io). Ask "what is around me?", "mine some iron" or "build a small hut here". Setup for Claude Desktop, Claude Code, ChatGPT and Codex is in [agent/README.md](agent/README.md).
 
 Many servers ban automated play; use it where it is allowed.

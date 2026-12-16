@@ -2,6 +2,8 @@
 
 Let an AI assistant see and play your Minecraft game. Piksel Agent is a Fabric client mod with a local control API, an [MCP](https://modelcontextprotocol.io) server that turns that API into tools for Claude, ChatGPT or Codex, and a command-line player that keeps an agent playing on its own.
 
+<p align="center"><img src="../docs/images/agent-demo.gif" width="600" alt="Piksel Agent chops a tree and crafts a crafting table on its own"></p>
+
 It drives the real game client, so everything a player can do is in reach: walking and pathfinding, looking, mining and placing blocks, attacking, crafting, inventories and chests, server menus, signs, chat and commands. The assistant reads the game as data (state, inventory, nearby blocks and entities, scoreboard, boss bars, tab list, chat, events) and asks for a screenshot only when it needs to see.
 
 ## Safety
