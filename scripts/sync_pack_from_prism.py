@@ -35,6 +35,13 @@ EXCLUDED_CONFIG_ENTRIES = (
     "minihud", "minihud.json", "malilib.json", "cape-provider", "durabilitytooltip-common.toml", "held-item-info.json",
     "controlify", "controlify.json", "e4mc", "freecam.json5", "freecam.toml", ".puzzle_cache",
     "resourceful-config-web.json",
+    # 2026-12-17 the owner removed the cosmetic mods, AppleSkin, Shulker Box Tooltip, ViaFabricPlus, Mouse Tweaks
+    # and Enchantment Descriptions.
+    "animatica.properties", "appleskin.json5", "bettergrass.json", "chat_heads.json5", "continuity.json",
+    "enchdesc.json", "entity_model_features.json", "entity_texture_features.json", "etf_warnings.json",
+    "highlighter.toml", "lambdynlights.toml", "MouseTweaks.cfg", "puzzle.json", "skyboxify.json",
+    "sodium-shadowy-path-blocks-options.json", "viafabricplus", "emf", "etf", "optigui", "polytone",
+    "shulkerboxtooltip.json", "bettermounthud.json",
 )
 USER_AGENT = "piksel-optimized-pack-sync"
 

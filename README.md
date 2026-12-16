@@ -25,7 +25,7 @@
 
 | | |
 |---|---|
-| **The pack** | About 45 mods (about 60 in the older editions) on top of [Fabulously Optimized](https://github.com/Fabulously-Optimized/fabulously-optimized): Sodium, Lithium, Iris shaders, entity culling, dynamic lights, zoom, Jade and more. ViaFabricPlus joins servers on older versions. Seven shader packs ready to pick. |
+| **The pack** | About 30 mods (about 40 in the older editions) on top of [Fabulously Optimized](https://github.com/Fabulously-Optimized/fabulously-optimized), kept to performance and a few useful tools: Sodium, Lithium, Iris shaders, entity culling, zoom, Jade and more. No purely cosmetic mods. Seven shader packs ready to pick. |
 | **Piksel Optimized** (mod) | Replaces the multiplayer screen with a server browser. Comes with about 900 servers from 10 regions, filtered for fakes and scams. |
 | **Piksel Agent** (mod + MCP) | Lets Claude, ChatGPT or Codex see your game and play it: walk, mine, craft, chat, open menus. Runs only on your own computer. [Read more](agent/README.md). |
 
@@ -51,9 +51,8 @@ Every later launch checks GitHub and downloads what changed, so you never update
 | | 26.4 | 26.1.2, 26.2, 26.3 | 1.21.11 |
 |---|---|---|---|
 | Joins Piksel Blok servers | ✓ | ✗ (they accept 26.4 only) | ✗ |
-| Older servers via ViaFabricPlus | down to very old versions | down to very old versions | down to very old versions |
-| Newer servers via ViaFabricPlus | is the newest | as far as that release's ViaFabricPlus reaches | up to 26.2 (ViaFabricPlus for 1.21.11 is no longer updated) |
-| Extra mods | | AppleSkin, BetterF3, Continuity, Cubes Without Borders, Enchantment Descriptions and about 10 more that have no 26.4 build yet | the same extras |
+| Servers it can join | those that accept 26.4 | those that accept that release | those that accept 1.21.11 |
+| Extra mods | | BetterF3, Cubes Without Borders, FastQuit, Paginated Advancements, Language Reload, Remove Reloading Screen (no 26.4 build yet) | the same extras |
 
 Pick 26.4 unless you need an older release.
 
@@ -65,7 +64,7 @@ Pick 26.4 unless you need an older release.
 - **Scam warnings:** flags MOTDs that ask you to "verify" your account (Microsoft-code phishing), copycats of big servers, and inflated or fake player counts.
 - **Live counts:** servers on screen are re-pinged every 15 seconds, the rest every 90; sort by players, rising, ping or name.
 - **Filters:** game mode (Survival, Skyblock, Lifesteal, BedWars, Towny, Prison and more), hide offline or full servers, only servers your version can join.
-- **Joins more servers:** shows which servers your version can join, and in the 26.4 and 26.3 editions switches ViaFabricPlus to auto-detect and remembers an older protocol for servers that break on the newest one.
+- **Joins more servers:** shows which servers your version can join. If you add ViaFabricPlus yourself, the 26.4 and 26.3 editions switch it to auto-detect and remember an older protocol for servers that break on the newest one.
 - **Favorites and recent:** one click to star, a tab for the servers you joined last.
 - **One list everywhere:** every instance with the mod shares the same server list, so a server you add shows up in all of them.
 

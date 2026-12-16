@@ -5,36 +5,12 @@ file = "config/BBEConfig.json"
 hash = "e5f2ee57e9f9c0bd81af26c1918ceee988b3d726014c411f439406dc0fe60ef1"
 
 [[files]]
-file = "config/MouseTweaks.cfg"
-hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
-
-[[files]]
 file = "config/PaginatedAdvancements.json5"
 hash = "151c2f7d5c2ca2836a98093f0328ad32970ed71610f2b450707b3b2fdd1c3c6b"
 
 [[files]]
-file = "config/animatica.properties"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "config/appleskin.json5"
-hash = "65edc28ca2bf6bd3e3684ae545fb74bcc0ec935a40d6ac60cb68c00c152e34fb"
-
-[[files]]
 file = "config/authme.jsonc"
 hash = "7be21b7617f2469822bee8c1d8060b89df32e05351c4599dedcb8de8d223d5ba"
-
-[[files]]
-file = "config/bettergrass.json"
-hash = "62f287d4e9c8d9e04e89f28990067251731dfa0d011d9de5591bc6b9728c9901"
-
-[[files]]
-file = "config/chat_heads.json5"
-hash = "fa175af7dd30cb6c61460cb097f95fd70be41354d624cba2b75bee8255f661ef"
-
-[[files]]
-file = "config/continuity.json"
-hash = "cabe00d1fd6091202d1180bd86d31bca69a5999a43317c3a77aea94da4f76016"
 
 [[files]]
 file = "config/crash_assistant/config.toml"
@@ -125,24 +101,8 @@ file = "config/dynamic_fps.json"
 hash = "f773c03c1cce5797e4d4698939ba8a06f421101a0403b8e018c3f3d86e752a45"
 
 [[files]]
-file = "config/enchdesc.json"
-hash = "4fb5cb608bfd085f88021026cdd43a65b79e09271a8881f75c46e19c3f00736c"
-
-[[files]]
-file = "config/entity_model_features.json"
-hash = "a11c4831e81ece6e8a1d41dbe6c468b1b93f028da0ff2716b3f1264d2a72c7eb"
-
-[[files]]
-file = "config/entity_texture_features.json"
-hash = "b796ea17ca7f7e21661d448dd834925d5627bd27894003549332da2ccd549344"
-
-[[files]]
 file = "config/entityculling.json"
 hash = "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
-
-[[files]]
-file = "config/etf_warnings.json"
-hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
@@ -150,7 +110,7 @@ hash = "3a10c19e3b28793fef09f1d0d2140c803b66ef6e7e7f6576a5f03ebc19c84f8c"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "e674aae43052e6c10a4a9c2df0b0d6c8e83a991e27f7500e077cd66c2db37087"
+hash = "b7ab67fadc691fe32763a4082c2cdc82c834e1cfd1690dc85930d2c4b41fb2cf"
 
 [[files]]
 file = "config/fastquit.toml"
@@ -163,10 +123,6 @@ hash = "bdd54ad580fc678a117e4f559daaed5ebbe0dde176127ddb95dd2d5e5b4e4818"
 [[files]]
 file = "config/forgeconfigapiport.toml"
 hash = "40dbe5b348f89b8ded62bcdfe32807ffc3e78fa8e0f81607a739580019fe5450"
-
-[[files]]
-file = "config/highlighter.toml"
-hash = "1d0ca575f3f59697b4d0103b85ca5884217458fb7ab9a3023c9daa7ed0e3d9e7"
 
 [[files]]
 file = "config/immediatelyfast.json"
@@ -225,10 +181,6 @@ file = "config/jade/sort-order.json"
 hash = "4c824044c04d3cdd4785fce0cb5d32cf0baa7a5cbecf8347cd528be4143566f1"
 
 [[files]]
-file = "config/lambdynlights.toml"
-hash = "f0b9dd95aa4730df63974af4955f204dc7b9c02d6f1fca01a3fc1ff83de424d2"
-
-[[files]]
 file = "config/languagereload.json"
 hash = "6862a307122b6bc61c0d64c1fc16bdacddc8b56b963b20f32c41ca16ae6fd515"
 
@@ -255,10 +207,6 @@ hash = "e5f2ee57e9f9c0bd81af26c1918ceee988b3d726014c411f439406dc0fe60ef1"
 [[files]]
 file = "config/modpack_defaults/config/PaginatedAdvancements.json5"
 hash = "3a1c71d2011cac176e00697237148ee882393b19394374862f8025f129d4c5a2"
-
-[[files]]
-file = "config/modpack_defaults/config/bettergrass.json"
-hash = "8aaf74864043e08741cc3c60f3ffe0d9aaf1fe757f111bb41064fb580d25bdf1"
 
 [[files]]
 file = "config/modpack_defaults/config/cape-provider/config.json"
@@ -353,12 +301,8 @@ file = "config/modpack_defaults/config/dynamic_fps.json"
 hash = "f773c03c1cce5797e4d4698939ba8a06f421101a0403b8e018c3f3d86e752a45"
 
 [[files]]
-file = "config/modpack_defaults/config/entity_texture_features.json"
-hash = "6a3760d2b7828efc524976294cc6fd17f16bdda9d9827bd55f8fcd58ce724355"
-
-[[files]]
 file = "config/modpack_defaults/config/fabric_loader_dependencies.json"
-hash = "e674aae43052e6c10a4a9c2df0b0d6c8e83a991e27f7500e077cd66c2db37087"
+hash = "b7ab67fadc691fe32763a4082c2cdc82c834e1cfd1690dc85930d2c4b41fb2cf"
 
 [[files]]
 file = "config/modpack_defaults/config/fastquit.toml"
@@ -371,10 +315,6 @@ hash = "3f5878535aacbfea79ae6da2f9142963f5662af3141692f0ba945767c9096ce5"
 [[files]]
 file = "config/modpack_defaults/config/isxander-main-menu-credits.json"
 hash = "db4dafafeccdf9462c18f56a865f3595ed44a63813e981e8fb83a25701eca53a"
-
-[[files]]
-file = "config/modpack_defaults/config/lambdynlights.toml"
-hash = "326ec0c840e65aedf5c6048ea6016d551be38cf23f692949e105a4a388ad8be7"
 
 [[files]]
 file = "config/modpack_defaults/config/midnightlib.json"
@@ -409,10 +349,6 @@ file = "config/modpack_defaults/config/sodium-extra-options.json"
 hash = "cb0a666a09b7274b20f1266e5b47df5900625acdfb3b213a2d5ea82804cbc07f"
 
 [[files]]
-file = "config/modpack_defaults/config/sodium-shadowy-path-blocks-options.json"
-hash = "4773ede8076bdbcfb6b8ea3de058a56120aa7438ee6b25de297c10aa8f5ce393"
-
-[[files]]
 file = "config/modpack_defaults/debug-profile.json"
 hash = "902b29e5f2044fa0011ac76281c700b52d83f1b5db6b605b8f702c8a99a55a2b"
 
@@ -433,10 +369,6 @@ file = "config/piksel-optimized.json"
 hash = "8fe9ff79ecc92546f7271fe6595a860a7e7a71ac651826f0efa7b23e89ebe159"
 
 [[files]]
-file = "config/puzzle.json"
-hash = "45ce0f0b227d11ae4e130214c14e7ce0cd78437066e95cb67f5227edda8da561"
-
-[[files]]
 file = "config/reeses_sodium_options.json"
 hash = "6dbf38d3c870c6f03539f7ea8150833b41f89a6ca5b86bcd3ff0ef19d881fc83"
 
@@ -447,10 +379,6 @@ hash = "f5ff731194f66727bfeb75a28a70104fc4687cbc84b69e60c94fe1b7d901f453"
 [[files]]
 file = "config/rrls.toml"
 hash = "3630be880dc7f037238b7e6347201d4f716ffc7e16db0a1498ef2f775cf8f5be"
-
-[[files]]
-file = "config/skyboxify.json"
-hash = "6ab1b9481c14c2c61339551ccbc244b7fe41f1d8edc7f8ac38b4390db378e07a"
 
 [[files]]
 file = "config/sodium-extra-options.json"
@@ -473,10 +401,6 @@ file = "config/sodium-options.json"
 hash = "49927db7b186f185eb3efd41cb141c2bc48c4a15eea1fc1ac0d392d397afdf69"
 
 [[files]]
-file = "config/sodium-shadowy-path-blocks-options.json"
-hash = "71c8d050837ca80f08b33231ffaf25907fe88536015fddcfac4099a0467fff63"
-
-[[files]]
 file = "config/spark/config.json"
 hash = "992ba9f3a4a7ce3de112eb95575328956fdc3ce6781c455ebce7b23db7e7da42"
 
@@ -497,58 +421,12 @@ file = "config/trender.json"
 hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
 
 [[files]]
-file = "config/viafabricplus/accounts.json"
-hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
-
-[[files]]
-file = "config/viafabricplus/settings.json"
-hash = "a8ed9309cbc37615223f35e4b99599701279e828ffd5f5d9393746c234e41ad5"
-
-[[files]]
-file = "config/viafabricplus/viaaprilfools.yml"
-hash = "44c3afa2f8138aae145e5ab9554cc75be3a7cbf19afee31ce233fc9eb4e08993"
-
-[[files]]
-file = "config/viafabricplus/viabackwards.yml"
-hash = "be5d82bfa2c3c67b03a794f7318d2dd28f4c22522c8425ab8e4ea30e8206ba28"
-
-[[files]]
-file = "config/viafabricplus/viabedrock.yml"
-hash = "faa2318294e9ae0ded2d836be486c2ffb184f7831d6c2594c501a6b5779369d4"
-
-[[files]]
-file = "config/viafabricplus/viabedrock/blob_cache/data.bdbd"
-hash = "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
-
-[[files]]
-file = "config/viafabricplus/viabedrock/blob_cache/index.bdbi"
-hash = "75aa85525f796be89ab09fd64378b7d21a3cb487c999b2dfe6fb232b7cab2dd3"
-
-[[files]]
-file = "config/viafabricplus/vialegacy.yml"
-hash = "64967e02dea2ef1c41d2fc1aeeca1aa9592cdbe51593dc1188638008ef4c88d6"
-
-[[files]]
-file = "config/viafabricplus/viaversion.yml"
-hash = "c2b47f74797ee3229c7b9e6b33c5eb88bf8ff62ac566f1c6c34870c45dcd1219"
-
-[[files]]
 file = "config/yacl.json5"
 hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "config/zoomify.json"
 hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
-
-[[files]]
-file = "mods/animaticarefabricated.pw.toml"
-hash = "8e3a4e5d87dbfc3b08ba024d2297d4d745ab73c7d74684bc93cdc0ac55318868"
-metafile = true
-
-[[files]]
-file = "mods/appleskin.pw.toml"
-hash = "06fdee11931358d5729c72bfa33e45405f2b88cbdf00a8c5fb5253f5599ea1e8"
-metafile = true
 
 [[files]]
 file = "mods/auth-me.pw.toml"
@@ -558,11 +436,6 @@ metafile = true
 [[files]]
 file = "mods/better-block-entities.pw.toml"
 hash = "b4cd1e372388fadea8346cb3e83ba043bbbb722d139d3ac4e56849c0bb46aade"
-metafile = true
-
-[[files]]
-file = "mods/better-mount-hud.pw.toml"
-hash = "6ef53c2c4e506e111b4bd7c1bc8804a5a7dcb2f6e3b79054575e73f6ce61ee94"
 metafile = true
 
 [[files]]
@@ -576,16 +449,6 @@ hash = "8b1e7e1d6edd89356541f1c817f07d8cb1edc78bb5de22ad17b4adbc40ee1ee3"
 metafile = true
 
 [[files]]
-file = "mods/bettergrassify.pw.toml"
-hash = "b109bb7aa43e8e942af0a3906004fa7fa4db37eff52fc219446aa0676d8242f6"
-metafile = true
-
-[[files]]
-file = "mods/chat-heads.pw.toml"
-hash = "4a07fd6f3a67de6bd7b31f8242eaff94ae2f5ec0d7e7bdced7750cdc542ac64e"
-metafile = true
-
-[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "36da095d93483077fd478960e75b1bd648261e37ed0be68d0f0db19004b6b891"
 metafile = true
@@ -593,11 +456,6 @@ metafile = true
 [[files]]
 file = "mods/configmanager.pw.toml"
 hash = "f8e460903e558f6dbbfa1816e8d3939db9fc38f7b506d0dd318608f69afcec6b"
-metafile = true
-
-[[files]]
-file = "mods/continuity.pw.toml"
-hash = "d53b229a5588d33a8dac8682cba4371b22b2cbe2541c7129506cfbd44daaf6f8"
 metafile = true
 
 [[files]]
@@ -621,23 +479,8 @@ hash = "481192fb349be87304022d2801bdf77be7082217fcdedf15a8f5da0a4e1a5ba5"
 metafile = true
 
 [[files]]
-file = "mods/enchantment-descriptions.pw.toml"
-hash = "e47921760df1dc2554a981d0d6f3fb24e833af52c0177bd7f9d957d15da0d2e6"
-metafile = true
-
-[[files]]
-file = "mods/entity-model-features.pw.toml"
-hash = "52356c102ff09c2e3c5f78bb6afd9d5ac51cdbfd2fd0063dc35d02a3a857be68"
-metafile = true
-
-[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "d1386f07dbb27ddc1d507772e7618dd40cbbdb2bfc08400049608e939ea3e034"
-metafile = true
-
-[[files]]
-file = "mods/entitytexturefeatures.pw.toml"
-hash = "42382106132267e329d5f8dec3f8625b15c6ba3e4950327f755402a347a9b1ca"
 metafile = true
 
 [[files]]
@@ -666,11 +509,6 @@ hash = "d46f1606904652805121033eeee6d9fb45e1bb8704de365b8121f1f0ebeea6d5"
 metafile = true
 
 [[files]]
-file = "mods/iceberg.pw.toml"
-hash = "7b6ebb3c482d8d8d783d342bfefee72c10fa7fe8b0cc9bf1df2bd593b7bcb2c7"
-metafile = true
-
-[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "e54161378bec6b190aa9239faef55f85f52d8f83e088785ebb1d824617c678eb"
 metafile = true
@@ -681,11 +519,6 @@ hash = "7da45ae93b814e4979c6baf99268c1648429ab159a93e08c3c2d003ed69269f4"
 metafile = true
 
 [[files]]
-file = "mods/item-highlighter.pw.toml"
-hash = "a6a668df35bd87934a7c2c32d829884955ee71af91b47377d88f170c04440e0a"
-metafile = true
-
-[[files]]
 file = "mods/ixeris.pw.toml"
 hash = "ec028635d04f4ac12ea92c37a6db83c7fa07af731f9514de47a9d7ed7141ac89"
 metafile = true
@@ -693,11 +526,6 @@ metafile = true
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "0e6f1b812f646b44f81819c8b2fb4d3fbfd133af8ce286a9128b161e15e032e4"
-metafile = true
-
-[[files]]
-file = "mods/lambdynamiclights.pw.toml"
-hash = "71255e25b05b6529d6a2873e4db079b7b6541f58a78d872bc19478afcb0ffd1c"
 metafile = true
 
 [[files]]
@@ -741,18 +569,8 @@ hash = "e4b9192ce7f54715dde7eb682ebab23aaaac10658b1bd08ba553a5f99b0124d1"
 metafile = true
 
 [[files]]
-file = "mods/mouse-tweaks.pw.toml"
-hash = "44f00c1a0e3d4f8717e805c30c862a597e7856472e72637800fd1a38d73fbd08"
-metafile = true
-
-[[files]]
 file = "mods/nbt-autocomplete.pw.toml"
 hash = "8d810b86eb6d8683fdd3b6c967e6e3b2e093bfb53c0e1dec72baec0644a4ef43"
-metafile = true
-
-[[files]]
-file = "mods/optigui.pw.toml"
-hash = "a96d1b2bfb7e9aa08e5f7446b14f4d4253d89cc675bbc285dc8d0dc6095db312"
 metafile = true
 
 [[files]]
@@ -767,21 +585,6 @@ hash = "433d4560eeadb57d187ee61d4ee53d081b0f655c2f32c42b49c95d4633cd0af0"
 [[files]]
 file = "mods/piksel-optimized-1.1.0+1.21.11.jar"
 hash = "23da62ad2afe3f6cee38556d0ecf607860bf53143145c5a17f0406f973bf942e"
-
-[[files]]
-file = "mods/polytone.pw.toml"
-hash = "5b7f9ab8f33fd270390c10eaee0b88b652747f3b3b5880de604c96ae13d3ff71"
-metafile = true
-
-[[files]]
-file = "mods/prickle.pw.toml"
-hash = "d86cafdbc512b249aae2a9a5ce9d99e4254694e631efed19454241ca80dde993"
-metafile = true
-
-[[files]]
-file = "mods/puzzle.pw.toml"
-hash = "3cbdb02ff4be022d7e0f9b82cd64a36669d5986d7ed3ddcf7bcdbacc0b1b4b2a"
-metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
@@ -799,23 +602,8 @@ hash = "a17a9c598d984e4ff28d0945dd0e8bf94b3125b1d669226b4ad736543dacef3f"
 metafile = true
 
 [[files]]
-file = "mods/shulkerboxtooltip.pw.toml"
-hash = "ce3e4703b73f66acb4f70eeb82964592aadda0ffae8cf7cdaf4939bb5ddac5b8"
-metafile = true
-
-[[files]]
-file = "mods/skyboxify.pw.toml"
-hash = "5ac0fa9844574d147fc1e1a2674e6e6890abbde677bf6ac06799b2adb9b2d014"
-metafile = true
-
-[[files]]
 file = "mods/sodium-extra.pw.toml"
 hash = "9677a789e5a64f3ce2a64f29981f8953e9044bba8dcde37190fed40854585113"
-metafile = true
-
-[[files]]
-file = "mods/sodium-shadowy-path-blocks.pw.toml"
-hash = "a18113472e83a0982b6597fec3c09eeba8969f79178f76e89d36381f4efed9cd"
 metafile = true
 
 [[files]]
@@ -831,11 +619,6 @@ metafile = true
 [[files]]
 file = "mods/tcdcommons.pw.toml"
 hash = "d6f3ba916da59bbfd18d8f474f5e8cff2335a8255069059c0cd3e1f69bd5b91b"
-metafile = true
-
-[[files]]
-file = "mods/viafabricplus.pw.toml"
-hash = "4a2312d3bcace736d3382304820440851b4b500916f3a92740313b44bec788c4"
 metafile = true
 
 [[files]]
