@@ -28,6 +28,7 @@ val versionSpecificSources = listOf(
     "com/pikselblok/pikselagent/camera/mixin/CameraWindowMixin.java",
     "com/pikselblok/pikselagent/session/WorldCreationVersionBridge.java",
     "com/pikselblok/pikselagent/input/InputVersionBridge.java",
+    "com/pikselblok/pikselagent/sound/SoundVersionBridge.java",
 )
 
 // Copied into build/ rather than added with an exclude: a source set exclude would also drop our own copies.

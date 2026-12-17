@@ -5,11 +5,13 @@ import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
 import com.pikselblok.pikselagent.motion.SmoothLook;
 import com.pikselblok.pikselagent.version.ContainerClickType;
+import java.util.List;
 import net.minecraft.client.Minecraft;
 
 /** Player state, chat and raw input: the routes the client had before the feature packages. */
 final class CoreRoutes {
     private static final Gson GSON = new Gson();
+    private static final long MAX_CHAT_WAIT_MILLIS = 25_000;
 
     private CoreRoutes() {}
 
@@ -22,12 +24,29 @@ final class CoreRoutes {
                 JsonSchema.empty(), true,
                 request -> ClientThread.call(() -> GameStateReader.readState(minecraft)));
         table.register("/chat/log",
-                "Received chat, system and action-bar messages after a sequence number (0 = all kept, last 1000).",
-                JsonSchema.object().integer("after", "Return entries with a higher sequence than this", false).build(),
+                "Received chat, system and action-bar messages after a sequence number (0 = all kept, last 1000)."
+                        + " Returns an array of {sequence, epochMillis, kind, text}. With waitMs it long-polls: returns"
+                        + " as soon as a newer message arrives; to react fast, call it in a loop with the last"
+                        + " sequence and waitMs=25000 instead of sleeping between calls.",
+                JsonSchema.object()
+                        .integer("after", "Return entries with a higher sequence than this", false)
+                        .integer("waitMs", "Long-poll: wait up to this many milliseconds (0-" + MAX_CHAT_WAIT_MILLIS + ", default 0) for a newer entry", false)
+                        .build(),
                 true,
                 request -> {
+                    long waitMillis = request.optionalLong("waitMs", 0);
+                    if (waitMillis < 0 || waitMillis > MAX_CHAT_WAIT_MILLIS) {
+                        throw new IllegalArgumentException("waitMs must be 0-" + MAX_CHAT_WAIT_MILLIS);
+                    }
+                    List<ChatLog.ChatEntry> found;
+                    try {
+                        found = chatLog.awaitEntriesAfter(request.optionalLong("after", 0), waitMillis);
+                    } catch (InterruptedException exception) {
+                        Thread.currentThread().interrupt();
+                        throw new IllegalStateException("interrupted while waiting for chat", exception);
+                    }
                     JsonArray entries = new JsonArray();
-                    for (ChatLog.ChatEntry entry : chatLog.entriesAfter(request.optionalLong("after", 0))) {
+                    for (ChatLog.ChatEntry entry : found) {
                         entries.add(GSON.toJsonTree(entry));
                     }
                     return entries;

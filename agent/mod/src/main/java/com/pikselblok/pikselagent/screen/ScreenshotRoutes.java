@@ -21,7 +21,9 @@ public final class ScreenshotRoutes {
     public static void register(RouteTable table) {
         Minecraft minecraft = Minecraft.getInstance();
         table.register("/screenshot",
-                "Capture the game frame (the 3D view as rendered, not the OS window) to an image file and return"
+                "Capture the last finished game frame exactly as shown in the window: the world plus HUD, chat,"
+                        + " open screens and menus (the GUI is drawn into the same frame; hide the HUD with /hud hidden=true"
+                        + " for a world-only shot). Not an OS window capture. Writes an image file and returns"
                         + " {imagePath, width, height, sourceWidth, sourceHeight}. Optionally crop to a rectangle given"
                         + " in pixels of the full-resolution frame (crop is applied first), then downscale to"
                         + " maxWidth (aspect kept, never upscaled). The newest 50 screenshots are kept. With settle it"

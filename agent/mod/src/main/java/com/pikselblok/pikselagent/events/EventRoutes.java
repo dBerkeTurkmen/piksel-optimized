@@ -18,7 +18,8 @@ public final class EventRoutes {
 
     private EventRoutes() {}
 
-    public static void register(RouteTable table) {
+    /** Returns the log so other packages can add their own event types (see {@link EventTypes}). */
+    public static EventLog register(RouteTable table) {
         EventLog log = new EventLog(LOG_CAPACITY);
         PacketEventState packetState = new PacketEventState();
         new ClientEventSource(log, packetState).register();
@@ -27,10 +28,11 @@ public final class EventRoutes {
         table.register("/events",
                 "Events in order after a sequence number (chat, system messages, join/disconnect, dimension change,"
                         + " tab-list joins/leaves, titles, death, health changes, teleports, game mode, level up,"
-                        + " container screens, nearby players). Kept: last " + LOG_CAPACITY + " events since the game"
+                        + " container screens, nearby players, sounds). Kept: last " + LOG_CAPACITY + " events since the game"
                         + " started. Call once with afterSequence=-1 to get the current position, then pass the returned"
                         + " nextSequence each time. With waitMs it long-polls and returns as soon as a matching event"
-                        + " exists. Response: {events:[{sequence, epochMillis, type, payload}], nextSequence,"
+                        + " exists: to react fast, long-poll in a loop (waitMs=25000) instead of sleeping between calls."
+                        + " Response: {events:[{sequence, epochMillis, type, payload}], nextSequence,"
                         + " latestSequence, oldestSequence, missed}; missed=true means events after afterSequence were"
                         + " already dropped from the buffer.",
                 JsonSchema.object()
@@ -54,6 +56,7 @@ public final class EventRoutes {
                     result.addProperty("latestSequence", log.latestSequence());
                     return result;
                 });
+        return log;
     }
 
     private static JsonObject readEvents(EventLog log, ApiRequest request) {

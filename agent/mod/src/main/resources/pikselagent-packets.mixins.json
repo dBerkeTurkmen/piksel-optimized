@@ -2,7 +2,7 @@
   "required": true,
   "package": "com.pikselblok.pikselagent.packets.mixin",
   "compatibilityLevel": "JAVA_25",
-  "client": [],
+  "client": ["ClientLevelPredictionAccessor", "ConnectionChannelAccessor"],
   "injectors": {
     "defaultRequire": 1
   }

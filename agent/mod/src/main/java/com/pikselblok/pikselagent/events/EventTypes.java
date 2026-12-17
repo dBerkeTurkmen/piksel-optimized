@@ -4,7 +4,7 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /** Every event type name with the payload fields an agent can expect. */
-final class EventTypes {
+public final class EventTypes {
     static final String CHAT = "chat";
     static final String SYSTEM_MESSAGE = "system_message";
     static final String ACTION_BAR = "action_bar";
@@ -26,6 +26,7 @@ final class EventTypes {
     static final String SCREEN_CLOSED = "screen_closed";
     static final String PLAYER_ENTITY_SPAWNED = "player_entity_spawned";
     static final String PLAYER_ENTITY_REMOVED = "player_entity_removed";
+    public static final String SOUND = "sound";
 
     static final Map<String, String> DESCRIPTIONS = describeAll();
 
@@ -55,6 +56,10 @@ final class EventTypes {
         descriptions.put(SCREEN_CLOSED, "Container closed by server or client. {containerId, by: server|client}");
         descriptions.put(PLAYER_ENTITY_SPAWNED, "Another player came into render range. {name, uuid, x, y, z}");
         descriptions.put(PLAYER_ENTITY_REMOVED, "Another player left render range or despawned. {name, uuid}");
+        descriptions.put(SOUND,
+                "The client started a sound; the same sound id within about 16 blocks is reported at most every 2 s"
+                        + " (repeats = how many were skipped since the last report; /sounds has every one)."
+                        + " {id, category, subtitle?, x, y, z, distance, direction, relativeYaw, volume, pitch, repeats}");
         return descriptions;
     }
 }

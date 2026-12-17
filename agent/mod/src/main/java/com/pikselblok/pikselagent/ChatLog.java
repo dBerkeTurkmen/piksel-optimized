@@ -3,6 +3,7 @@ package com.pikselblok.pikselagent;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.concurrent.TimeUnit;
 
 /** Ring buffer of received messages; readers poll with the last sequence number they saw. */
 public final class ChatLog {
@@ -21,6 +22,22 @@ public final class ChatLog {
             entries.removeFirst();
         }
         entries.addLast(new ChatEntry(nextSequence++, System.currentTimeMillis(), kind, text));
+        notifyAll();
+    }
+
+    /** Blocks up to waitMillis until an entry after sequence exists; wait() releases the lock for add(). */
+    synchronized List<ChatEntry> awaitEntriesAfter(long sequence, long waitMillis) throws InterruptedException {
+        long deadlineNanos = System.nanoTime() + TimeUnit.MILLISECONDS.toNanos(waitMillis);
+        List<ChatEntry> result = entriesAfter(sequence);
+        while (result.isEmpty()) {
+            long remainingMillis = TimeUnit.NANOSECONDS.toMillis(deadlineNanos - System.nanoTime());
+            if (remainingMillis <= 0) {
+                break;
+            }
+            wait(remainingMillis);
+            result = entriesAfter(sequence);
+        }
+        return result;
     }
 
     synchronized List<ChatEntry> entriesAfter(long sequence) {
