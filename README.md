@@ -5,7 +5,7 @@
 <h1 align="center">Piksel Optimized</h1>
 
 <p align="center">
-  <b>A fast, good-looking Fabric modpack with a better multiplayer screen, and an AI that can play with you.</b><br>
+  <b>A fast Fabric modpack for server admins, server developers and players: a better multiplayer screen, and an AI that can play with you.</b><br>
   Minecraft 1.21.11 to 26.4 · Prism Launcher · updates itself on every launch
 </p>
 
@@ -13,7 +13,8 @@
   <a href="#install"><img src="https://img.shields.io/badge/Minecraft-26.4-3c8527?style=flat-square" alt="Minecraft 26.4"></a>
   <a href="#install"><img src="https://img.shields.io/badge/also-26.3%20%C2%B7%2026.2%20%C2%B7%2026.1.2%20%C2%B7%201.21.11-5b7d3a?style=flat-square" alt="Also 26.3, 26.2, 26.1.2, 1.21.11"></a>
   <img src="https://img.shields.io/badge/loader-Fabric-dbd0b4?style=flat-square" alt="Fabric">
-  <a href="https://github.com/dBerkeTurkmen/piksel-optimized/releases"><img src="https://img.shields.io/github/v/release/dBerkeTurkmen/piksel-optimized?style=flat-square" alt="Latest release"></a>
+  <a href="pack/pack.toml"><img src="https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2FdBerkeTurkmen%2Fpiksel-optimized%2Fmain%2Fpack%2Fpack.toml&query=%24.version&label=pack&style=flat-square" alt="Pack version"></a>
+  <a href="https://github.com/dBerkeTurkmen/piksel-optimized/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/dBerkeTurkmen/piksel-optimized/build.yml?branch=main&style=flat-square&label=build" alt="Build"></a>
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue?style=flat-square" alt="License"></a>
 </p>
 
@@ -25,8 +26,8 @@
 
 | | |
 |---|---|
-| **The pack** | About 40 mods on top of [Fabulously Optimized](https://github.com/Fabulously-Optimized/fabulously-optimized), kept to performance and a few useful tools: Sodium, Lithium, Iris shaders, entity culling, Hold That Chunk, Entity View Distance, zoom, Jade, Crash Assistant, No Chat Reports and more. No purely cosmetic mods. Seven shader packs ready to pick. |
-| **Piksel Optimized** (mod) | Replaces the multiplayer screen with a server browser. Comes with about 900 servers from 10 regions, filtered for fakes and scams. |
+| **The pack** | About 40 mods on top of [Fabulously Optimized](https://github.com/Fabulously-Optimized/fabulously-optimized), kept to performance and a few useful tools: Sodium, Lithium, Iris shaders, entity culling, Entity View Distance, zoom, Jade, Crash Assistant and more. No purely cosmetic mods, and nothing that hides what the server really sends (see [Differences from vanilla](#differences-from-vanilla)). Seven shader packs ready to pick. |
+| **Piksel Optimized** (mod) | Replaces the multiplayer screen with a server browser. Comes with about 3000 servers from 10 regions, filtered for fakes and scams. |
 | **Piksel Agent** (mod + MCP) | Lets Claude, ChatGPT or Codex see your game and play it: walk, mine, craft, chat, open menus. Runs only on your own computer. [Read more](agent/README.md). |
 
 ## Install
@@ -50,11 +51,10 @@ Every later launch checks GitHub and downloads what changed, so you never update
 
 | | 26.4 | 26.1.2, 26.2, 26.3 | 1.21.11 |
 |---|---|---|---|
-| Joins Piksel Blok servers | ✓ | ✗ (they accept 26.4 only) | ✗ |
 | Servers it can join | those that accept 26.4 | those that accept that release | those that accept 1.21.11 |
 | Extra mods | | BetterF3, Cubes Without Borders, FastQuit, Paginated Advancements, Language Reload, Remove Reloading Screen, zfastnoise, AudioThrottle (no 26.4 build yet); zfastsurface on 26.2 and 26.3 | the same extras, without zfastsurface |
 
-Pick 26.4 unless you need an older release.
+Pick the release your server runs, or 26.4 to play on the newest servers.
 
 ## The server browser
 
@@ -71,6 +71,18 @@ Pick 26.4 unless you need an older release.
 The classic vanilla list is one button away, and removing the mod leaves your `servers.dat` untouched.
 
 <br clear="right">
+
+## Differences from vanilla
+
+The pack is meant for people who run and build servers, so it leaves out mods that would make a server look different from what it really is (no chunk holding past the server's view distance, no chat-signing changes). What still differs from a vanilla client:
+
+- **Rendering:** Sodium, Iris, Better Block Entities and ImmediatelyFast draw terrain, chests, signs, beds and the HUD their own way. Resource packs with core shaders can look different, and Iris turns them off while a shader pack is on.
+- **Frame rate:** far higher than a vanilla client on the same machine, so a build that runs smoothly here can still lag for vanilla players.
+- **Vanilla bugs:** Debugify fixes client bugs that vanilla players still have, so a bug report may not reproduce here.
+- **Sounds:** AudioThrottle (not on 26.4) caps floods of the same sound and particle.
+- **Singleplayer only:** Lithium, zfastnoise and zfastsurface change the integrated server's logic and world generation (they aim for vanilla results); joining a server is not affected.
+- **Client brand:** servers see a Fabric client, which anticheats and mod blockers may treat differently from vanilla.
+- **Server browser:** it pings every listed server (on-screen ones every 15 seconds, the rest every 90), which a strict DDoS filter may notice.
 
 ## AI plays Minecraft
 

@@ -6,7 +6,7 @@ body:
     id: edition
     attributes:
       label: Edition
-      options: ["26.4", "1.21.11"]
+      options: ["26.4", "26.3", "26.2", "26.1.2", "1.21.11"]
     validations:
       required: true
   - type: dropdown

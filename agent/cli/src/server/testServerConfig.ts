@@ -47,7 +47,7 @@ export const TEST_SERVER_PROPERTIES: Readonly<Record<string, string>> = {
   "enable-rcon": "true",
   "rcon.port": String(TEST_SERVER_RCON.port),
   "rcon.password": TEST_SERVER_RCON.password,
-  motd: "Piksel Blok agent test server",
+  motd: "Piksel Agent test server",
 };
 
 export function renderServerProperties(properties: Readonly<Record<string, string>>): string {
