@@ -39,7 +39,7 @@ final class InstanceOptionEntry<T> implements OptionEntry {
         json.addProperty("category", category);
         JsonElement value = currentValue();
         json.add("value", value);
-        json.addProperty("type", jsonTypeName(value));
+        json.addProperty("type", typeName(value));
         OptionDomainReader.read(option).describeInto(json);
         return json;
     }
@@ -50,7 +50,8 @@ final class InstanceOptionEntry<T> implements OptionEntry {
         if (problem != null) {
             return problem;
         }
-        DataResult<T> parsed = option.codec().parse(JsonOps.INSTANCE, value);
+        Optional<T> rawValue = parseRawValue(value);
+        DataResult<T> parsed = rawValue.isPresent() ? DataResult.success(rawValue.get()) : option.codec().parse(JsonOps.INSTANCE, value);
         Optional<T> parsedValue = parsed.result();
         if (parsedValue.isEmpty()) {
             return parsed.error().map(DataResult.Error::message).orElse("not a valid value");
@@ -66,19 +67,49 @@ final class InstanceOptionEntry<T> implements OptionEntry {
         return null;
     }
 
+    // Numbers and booleans travel as the in-game value: some codecs store something else in options.txt (fov is
+    // written as (fov - 70) / 40), which would not match the min/max the domain reports.
+    @SuppressWarnings("unchecked")
+    private Optional<T> parseRawValue(JsonElement value) {
+        T current = option.get();
+        if (!(value instanceof JsonPrimitive primitive)) {
+            return Optional.empty();
+        }
+        if (current instanceof Integer && primitive.isNumber()) {
+            double number = primitive.getAsDouble();
+            return number == Math.rint(number) ? Optional.of((T) Integer.valueOf((int) number)) : Optional.empty();
+        }
+        if (current instanceof Double && primitive.isNumber()) {
+            return Optional.of((T) Double.valueOf(primitive.getAsDouble()));
+        }
+        if (current instanceof Boolean && primitive.isBoolean()) {
+            return Optional.of((T) Boolean.valueOf(primitive.getAsBoolean()));
+        }
+        return Optional.empty();
+    }
+
     JsonElement currentValue() {
+        T current = option.get();
+        if (current instanceof Number number) {
+            return new JsonPrimitive(number);
+        }
+        if (current instanceof Boolean bool) {
+            return new JsonPrimitive(bool);
+        }
         return option.codec().encodeStart(JsonOps.INSTANCE, option.get()).result().orElse(new JsonPrimitive(String.valueOf(option.get())));
     }
 
-    static String jsonTypeName(JsonElement value) {
-        if (value instanceof JsonPrimitive primitive) {
-            if (primitive.isBoolean()) {
-                return "boolean";
-            }
-            if (primitive.isNumber()) {
-                return primitive.getAsDouble() == Math.rint(primitive.getAsDouble()) ? "integer" : "number";
-            }
+    private String typeName(JsonElement value) {
+        T current = option.get();
+        if (current instanceof Integer) {
+            return "integer";
         }
-        return "string";
+        if (current instanceof Number) {
+            return "number";
+        }
+        if (current instanceof Boolean) {
+            return "boolean";
+        }
+        return value instanceof JsonPrimitive primitive && primitive.isNumber() ? "number" : "string";
     }
 }
