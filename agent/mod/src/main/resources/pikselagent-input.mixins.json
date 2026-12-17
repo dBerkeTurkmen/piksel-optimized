@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.pikselblok.pikselagent.input.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "BookEditScreenPagesAccessor",
+    "ContainerScreenPositionAccessor",
+    "KeyboardHandlerInputInvoker",
+    "MouseHandlerInputAccessor",
+    "ScreenRenderablesAccessor",
+    "SignEditScreenTextAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

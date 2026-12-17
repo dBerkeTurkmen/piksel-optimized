@@ -5,6 +5,7 @@ import com.pikselblok.pikselagent.camera.CameraMode;
 import com.pikselblok.pikselagent.camera.CameraReconnect;
 import com.pikselblok.pikselagent.camera.CameraRoutes;
 import com.pikselblok.pikselagent.events.EventRoutes;
+import com.pikselblok.pikselagent.input.InputRoutes;
 import com.pikselblok.pikselagent.inventory.InventoryRoutes;
 import com.pikselblok.pikselagent.macro.MacroRoutes;
 import com.pikselblok.pikselagent.options.OptionRoutes;
@@ -52,6 +53,7 @@ public final class AgentClientMod implements ClientModInitializer {
         CameraRoutes.register(table);
         SessionRoutes.register(table);
         OptionRoutes.register(table);
+        InputRoutes.register(table);
         if (FabricLoader.getInstance().isModLoaded("baritone")) {
             BaritoneRoutes.register(table);
         }

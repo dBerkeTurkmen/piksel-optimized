@@ -35,6 +35,7 @@
     "pikselagent-screen.mixins.json",
     "pikselagent-macro.mixins.json",
     "pikselagent-pathfinding.mixins.json",
-    "pikselagent-camera.mixins.json"
+    "pikselagent-camera.mixins.json",
+    "pikselagent-input.mixins.json"
   ]
 }
