@@ -16,7 +16,7 @@ public final class ConnectionController {
         return minecraft.level != null && minecraft.getConnection() != null;
     }
 
-    static String connect(Minecraft minecraft, String address) {
+    public static String connect(Minecraft minecraft, String address) {
         if (isConnected(minecraft)) {
             throw new IllegalStateException("already connected to " + currentAddress(minecraft));
         }

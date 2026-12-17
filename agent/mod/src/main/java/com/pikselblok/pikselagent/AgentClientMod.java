@@ -7,12 +7,14 @@ import com.pikselblok.pikselagent.camera.CameraRoutes;
 import com.pikselblok.pikselagent.events.EventRoutes;
 import com.pikselblok.pikselagent.inventory.InventoryRoutes;
 import com.pikselblok.pikselagent.macro.MacroRoutes;
+import com.pikselblok.pikselagent.options.OptionRoutes;
 import com.pikselblok.pikselagent.packets.PacketRoutes;
 import com.pikselblok.pikselagent.pathfinding.PathfindingRoutes;
 import com.pikselblok.pikselagent.reflex.ReflexRoutes;
 import com.pikselblok.pikselagent.screen.DisplayRoutes;
 import com.pikselblok.pikselagent.screen.ScreenshotRoutes;
 import com.pikselblok.pikselagent.server.ServerInfoRoutes;
+import com.pikselblok.pikselagent.session.SessionRoutes;
 import com.pikselblok.pikselagent.world.WorldRoutes;
 import java.io.IOException;
 import java.net.BindException;
@@ -48,6 +50,8 @@ public final class AgentClientMod implements ClientModInitializer {
         DisplayRoutes.register(table);
         PathfindingRoutes.register(table);
         CameraRoutes.register(table);
+        SessionRoutes.register(table);
+        OptionRoutes.register(table);
         if (FabricLoader.getInstance().isModLoaded("baritone")) {
             BaritoneRoutes.register(table);
         }
