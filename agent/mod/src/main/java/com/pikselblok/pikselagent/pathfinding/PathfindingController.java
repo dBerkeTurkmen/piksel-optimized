@@ -1,6 +1,7 @@
 package com.pikselblok.pikselagent.pathfinding;
 
 import com.google.gson.JsonObject;
+import com.pikselblok.pikselagent.motion.MovementOwner;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.Deque;
@@ -32,15 +33,22 @@ final class PathfindingController {
     private int nextJobNumber = 1;
 
     JsonObject startGoto(Minecraft minecraft, GotoJob.Settings settings) {
+        return startGoto(minecraft, settings, false);
+    }
+
+    JsonObject startGoto(Minecraft minecraft, GotoJob.Settings settings, boolean landFirstWhenFlying) {
         if (minecraft.player == null || minecraft.level == null) {
             throw new IllegalStateException("no player: not in a world");
         }
         GotoJob job = new GotoJob("goto-" + nextJobNumber++, settings);
+        job.landFirstWhenFlying = landFirstWhenFlying;
         GotoJob replaced = activeJob;
         if (replaced != null) {
             replaced.finish(GotoJob.State.CANCELLED, "replaced by " + job.id);
             movementKeys.releaseAll();
         }
+        // Fly, elytra, ride, combat and smooth look jobs drive the same keys; only one job may own them.
+        MovementOwner.claim(job.id, newOwnerJobId -> stopReplacedByOtherJob(job, newOwnerJobId));
         activeJob = job;
         recentJobs.addFirst(job);
         while (recentJobs.size() > RECENT_JOB_LIMIT) {
@@ -48,6 +56,14 @@ final class PathfindingController {
         }
         tickActiveJob(minecraft);
         return job.toStatusJson();
+    }
+
+    private void stopReplacedByOtherJob(GotoJob job, String newOwnerJobId) {
+        job.finish(GotoJob.State.CANCELLED, "replaced by " + newOwnerJobId);
+        if (job == activeJob) {
+            movementKeys.releaseAll();
+            activeJob = null;
+        }
     }
 
     JsonObject status(@Nullable String jobId) {
@@ -70,6 +86,7 @@ final class PathfindingController {
             job.finish(GotoJob.State.CANCELLED, "cancelled by request");
             if (job == activeJob) {
                 movementKeys.releaseAll();
+                MovementOwner.release(job.id);
                 activeJob = null;
             }
         }
@@ -118,6 +135,7 @@ final class PathfindingController {
         executor.tick(minecraft, job);
         if (!job.isRunning()) {
             movementKeys.releaseAll();
+            MovementOwner.release(job.id);
             activeJob = null;
         }
     }

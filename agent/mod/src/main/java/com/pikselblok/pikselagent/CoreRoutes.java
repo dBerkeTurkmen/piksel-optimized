@@ -3,6 +3,7 @@ package com.pikselblok.pikselagent;
 import com.google.gson.Gson;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
+import com.pikselblok.pikselagent.motion.SmoothLook;
 import com.pikselblok.pikselagent.version.ContainerClickType;
 import net.minecraft.client.Minecraft;
 
@@ -71,14 +72,24 @@ final class CoreRoutes {
                 JsonSchema.object().integer("slot", "Hotbar slot 0-8", true).build(), false,
                 request -> message(ClientThread.call(
                         () -> InputController.selectHotbarSlot(minecraft, request.requiredInt("slot")))));
-        table.register("/look", "Set the player's rotation.",
-                JsonSchema.object()
+        table.register("/look",
+                "Set the player's rotation. Without durationMs it snaps instantly (anticheats may flag large snaps);"
+                        + " with durationMs it turns smoothly along an eased curve and returns a job to poll with"
+                        + " /look/status (see also /look/at for points and entities).",
+                SmoothLook.addTimingSchema(JsonSchema.object()
                         .number("yaw", "Degrees; 0 = south (+Z), 90 = west, 180 = north, -90 = east", true)
-                        .number("pitch", "Degrees; -90 up, 0 level, 90 down", true)
+                        .number("pitch", "Degrees; -90 up, 0 level, 90 down", true))
                         .build(),
                 false,
-                request -> message(ClientThread.call(() -> InputController.look(
-                        minecraft, (float) request.requiredDouble("yaw"), (float) request.requiredDouble("pitch")))));
+                request -> {
+                    if (request.has("durationMs")) {
+                        return SmoothLook.startRotation(
+                                request, request.requiredDouble("yaw"), request.requiredDouble("pitch"));
+                    }
+                    SmoothLook.cancelRunningForInstantLook();
+                    return message(ClientThread.call(() -> InputController.look(
+                            minecraft, (float) request.requiredDouble("yaw"), (float) request.requiredDouble("pitch"))));
+                });
         table.register("/key/click", "Press and release a key mapping once.",
                 JsonSchema.object()
                         .string("key", "forward/back/left/right/jump/sneak/sprint/use/attack, or any mapping name such as key.inventory, key.drop, key.swapOffhand", true)

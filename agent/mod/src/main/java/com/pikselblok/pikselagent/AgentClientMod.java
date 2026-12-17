@@ -9,6 +9,7 @@ import com.pikselblok.pikselagent.input.InputRoutes;
 import com.pikselblok.pikselagent.inventory.InventoryRoutes;
 import com.pikselblok.pikselagent.macro.MacroRoutes;
 import com.pikselblok.pikselagent.options.OptionRoutes;
+import com.pikselblok.pikselagent.motion.MotionRoutes;
 import com.pikselblok.pikselagent.packets.PacketRoutes;
 import com.pikselblok.pikselagent.pathfinding.PathfindingRoutes;
 import com.pikselblok.pikselagent.reflex.ReflexRoutes;
@@ -50,6 +51,7 @@ public final class AgentClientMod implements ClientModInitializer {
         ScreenshotRoutes.register(table);
         DisplayRoutes.register(table);
         PathfindingRoutes.register(table);
+        MotionRoutes.register(table);
         CameraRoutes.register(table);
         SessionRoutes.register(table);
         OptionRoutes.register(table);

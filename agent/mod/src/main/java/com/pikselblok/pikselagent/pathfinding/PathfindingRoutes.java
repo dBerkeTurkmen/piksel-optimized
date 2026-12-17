@@ -40,10 +40,13 @@ public final class PathfindingRoutes {
                         + " tricks). Returns at once with the job id and first status; poll /goto/status. Only one"
                         + " goto runs at a time: a new one cancels the old. Re-plans when stuck, off the path, or when"
                         + " a partial path ends (as chunks load). Pauses while any screen is open; fails on death,"
-                        + " disconnect, dimension change or timeout. Keys are released whenever it stops."
-                        + MOVES + SEARCH_LIMITS,
+                        + " disconnect, dimension change or timeout. Keys are released whenever it stops. Walks only:"
+                        + " while creative-flying it fails pointing to /fly/goto unless land:true. Starting it stops"
+                        + " any fly, elytra, ride, combat or smooth look job." + MOVES + SEARCH_LIMITS,
                 targetSchema()
                         .bool("sprint", "Hold sprint while walking straight (default true)", false)
+                        .bool("land", "If creative-flying, sink with sneak until grounded, then walk (default false:"
+                                + " fail with a hint to /fly/goto)", false)
                         .integer("timeoutMs", "Give up after this many ms (default 300000, max 3600000)", false)
                         .build(),
                 false,
@@ -51,7 +54,8 @@ public final class PathfindingRoutes {
                     GotoJob.Settings settings = new GotoJob.Settings(goalFrom(request),
                             request.optionalBoolean("sprint", true), maxNodesFrom(request), timeBudgetFrom(request),
                             boundedLong(request, "timeoutMs", DEFAULT_TIMEOUT_MILLIS, 1_000, MAX_TIMEOUT_MILLIS));
-                    return ClientThread.call(() -> controller.startGoto(minecraft, settings));
+                    boolean landFirstWhenFlying = request.optionalBoolean("land", false);
+                    return ClientThread.call(() -> controller.startGoto(minecraft, settings, landFirstWhenFlying));
                 });
         table.register("/goto/status",
                 "Progress of a goto job (default: the running one, else the latest). Fields: id, state"

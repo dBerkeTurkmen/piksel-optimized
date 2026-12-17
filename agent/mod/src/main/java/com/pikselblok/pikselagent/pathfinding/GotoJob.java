@@ -27,6 +27,8 @@ final class GotoJob {
     @Nullable String reason;
     long finishedAtNanos;
     boolean paused;
+    /** /goto land:true: while creative-flying, sink with sneak until grounded instead of failing. */
+    boolean landFirstWhenFlying;
 
     @Nullable ClientLevel plannedLevel;
     @Nullable PathSearch search;

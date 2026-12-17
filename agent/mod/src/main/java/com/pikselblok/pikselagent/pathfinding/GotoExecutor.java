@@ -61,7 +61,13 @@ final class GotoExecutor {
         }
         // Walking keys do nothing useful while flying; the planner assumes ground movement.
         if (player.getAbilities().flying) {
-            job.finish(GotoJob.State.FAILED, "player is flying (creative/spectator); land first, e.g. double-tap jump");
+            if (job.landFirstWhenFlying && !player.isSpectator()
+                    && job.elapsedMillis() <= job.settings.timeoutMillis()) {
+                movementKeys.apply(minecraft.options, false, false, false, true);
+                return;
+            }
+            job.finish(GotoJob.State.FAILED, "player is flying (creative/spectator): /goto only walks. Use /fly/goto"
+                    + " to fly there, or call /goto with land:true to sink and land first (not possible as spectator)");
             return;
         }
         if (job.plannedLevel != null && job.plannedLevel != level) {
