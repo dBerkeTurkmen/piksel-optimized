@@ -1,0 +1,13 @@
+name = "AudioThrottle"
+filename = "audiothrottle-1.0.0-26.1x.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/KEwZNpc5/versions/2eoj8BDk/audiothrottle-1.0.0-26.1x.jar"
+hash-format = "sha512"
+hash = "eca764429ef7ec6c5b7c3ca4cfe06d5c9cf3a320ad4260b561c1815893ff8a2ce27731f8cac9ee88512f3efec9006855ce531f762ef1d9e83893e844c02e19db"
+
+[update]
+[update.modrinth]
+mod-id = "KEwZNpc5"
+version = "2eoj8BDk"

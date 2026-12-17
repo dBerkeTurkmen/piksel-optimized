@@ -25,7 +25,7 @@
 
 | | |
 |---|---|
-| **The pack** | About 30 mods (about 40 in the older editions) on top of [Fabulously Optimized](https://github.com/Fabulously-Optimized/fabulously-optimized), kept to performance and a few useful tools: Sodium, Lithium, Iris shaders, entity culling, zoom, Jade and more. No purely cosmetic mods. Seven shader packs ready to pick. |
+| **The pack** | About 40 mods on top of [Fabulously Optimized](https://github.com/Fabulously-Optimized/fabulously-optimized), kept to performance and a few useful tools: Sodium, Lithium, Iris shaders, entity culling, Hold That Chunk, Entity View Distance, zoom, Jade, Crash Assistant, No Chat Reports and more. No purely cosmetic mods. Seven shader packs ready to pick. |
 | **Piksel Optimized** (mod) | Replaces the multiplayer screen with a server browser. Comes with about 900 servers from 10 regions, filtered for fakes and scams. |
 | **Piksel Agent** (mod + MCP) | Lets Claude, ChatGPT or Codex see your game and play it: walk, mine, craft, chat, open menus. Runs only on your own computer. [Read more](agent/README.md). |
 
@@ -52,7 +52,7 @@ Every later launch checks GitHub and downloads what changed, so you never update
 |---|---|---|---|
 | Joins Piksel Blok servers | ✓ | ✗ (they accept 26.4 only) | ✗ |
 | Servers it can join | those that accept 26.4 | those that accept that release | those that accept 1.21.11 |
-| Extra mods | | BetterF3, Cubes Without Borders, FastQuit, Paginated Advancements, Language Reload, Remove Reloading Screen (no 26.4 build yet) | the same extras |
+| Extra mods | | BetterF3, Cubes Without Borders, FastQuit, Paginated Advancements, Language Reload, Remove Reloading Screen, zfastnoise, AudioThrottle (no 26.4 build yet); zfastsurface on 26.2 and 26.3 | the same extras, without zfastsurface |
 
 Pick 26.4 unless you need an older release.
 

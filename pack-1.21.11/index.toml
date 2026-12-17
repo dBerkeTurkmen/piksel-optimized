@@ -14,79 +14,7 @@ hash = "7be21b7617f2469822bee8c1d8060b89df32e05351c4599dedcb8de8d223d5ba"
 
 [[files]]
 file = "config/crash_assistant/config.toml"
-hash = "0b5d22bd077a124fa7565f121338f4de61c97f675f73427f8d8a079c3107ad42"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/be_by.json"
-hash = "db87c9322336f3ef307fee2ba2773bb4cda4fc91177efc83748463e5292870c3"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/en_us.json"
-hash = "606aaa760bbdab452c88a6060b658c8a2f22d27f7b7bdb8ae02e5af4631a243b"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/es_es.json"
-hash = "77d1c1ba2d046c4107da77a5c71bb4f4a2104e6be68cbfd3f7dab21f0aef6558"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/es_ve.json"
-hash = "24a72173ce51305204c9fad15c44c12d4d0950ab73300aeec26cbd5d12a50e1c"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/et_ee.json"
-hash = "5cc900fe1d69d4ea83e9921a55d87e299564640168bcc3a56d3a7253cb0d205e"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/fr_fr.json"
-hash = "843e10d26a04448cc21dce3f7ae09aa94d5d7948d6274d44287026ef905d7eca"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/he_il.json"
-hash = "eafeab68f416c3dfc552e09285fcb25b10de50037351fb0c62ad7211f97b2038"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/it_it.json"
-hash = "b6fe83c1d34c0dd7371166f990d3bfa792c5dff8738dbb0367117845a75f2c20"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/ms_my.json"
-hash = "9c063fa3a790e504553c8eafb37c7ef18ef6ae081d62a3e5ca3c572b88a29f61"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/pl_pl.json"
-hash = "894776d9af25cc3372c027fc36bf12a25f8558857f3461c8ea7a2c66b7a0b63c"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/ro_ro.json"
-hash = "f2f5dd32c2b0c905fd9dbee03dccfab71ddc4df9cda7c39b93672d3df30579e6"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/ru_ru.json"
-hash = "5f6dcfc48b119061105cbe76168e5ee11b0504a3f236b6485874b8a73271e5f7"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/uk_ua.json"
-hash = "be34a0fa7710209f151f89524339fef9f7fbc8328ffa0eb385e53ca57d5273f6"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/vi_vn.json"
-hash = "e353870c54a5876db06d7d65f10424b528f0fb95d436c02683be5641c931bfc9"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json"
-hash = "7c1ba256d56a2bec446dffd62711ef3c7e95e45a2d0aa9014834884279553012"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/zh_tw.json"
-hash = "cfb038a8583eeb5996fed030c80791cdfc960838075746b7288932b921a925e5"
-
-[[files]]
-file = "config/crash_assistant/crash_assistant_localization_overrides/zlm_arab.json"
-hash = "3a4522c5494577ffd3fd9b6839cc89b98fef3f50c5897e1bf690aace9150fc16"
-
-[[files]]
-file = "config/crash_assistant/scripts/log_analysis/blame-mods.jexl"
-hash = "de66a45e91c5c7d55c26d22b62c8474d2cc980a53e2904719a6e8f5d1381fed7"
+hash = "233f0b8fe8edb874da49602ae67476fdf37a6d5a78db434f863ccba4b4f86565"
 
 [[files]]
 file = "config/cwb.json"
@@ -107,10 +35,6 @@ hash = "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
 hash = "3a10c19e3b28793fef09f1d0d2140c803b66ef6e7e7f6576a5f03ebc19c84f8c"
-
-[[files]]
-file = "config/fabric_loader_dependencies.json"
-hash = "b7ab67fadc691fe32763a4082c2cdc82c834e1cfd1690dc85930d2c4b41fb2cf"
 
 [[files]]
 file = "config/fastquit.toml"
@@ -214,79 +138,7 @@ hash = "bfaed4a90f4b3b2ddb8fce57a7c4d9d2011a154c7f6bd8f005e79dff8ead6230"
 
 [[files]]
 file = "config/modpack_defaults/config/crash_assistant/config.toml"
-hash = "0b5d22bd077a124fa7565f121338f4de61c97f675f73427f8d8a079c3107ad42"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/be_by.json"
-hash = "db87c9322336f3ef307fee2ba2773bb4cda4fc91177efc83748463e5292870c3"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/en_us.json"
-hash = "1379dba87dafc27bb98363add32e5bb93ed9a1339b94eddf5b65b500d1d4e647"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/es_es.json"
-hash = "24a72173ce51305204c9fad15c44c12d4d0950ab73300aeec26cbd5d12a50e1c"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/es_ve.json"
-hash = "24a72173ce51305204c9fad15c44c12d4d0950ab73300aeec26cbd5d12a50e1c"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/et_ee.json"
-hash = "5cc900fe1d69d4ea83e9921a55d87e299564640168bcc3a56d3a7253cb0d205e"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/fr_fr.json"
-hash = "843e10d26a04448cc21dce3f7ae09aa94d5d7948d6274d44287026ef905d7eca"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/he_il.json"
-hash = "eafeab68f416c3dfc552e09285fcb25b10de50037351fb0c62ad7211f97b2038"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/it_it.json"
-hash = "12d6de74be3cf88df4aff6fe8343a16b134808a71d62dd7460e50549cd5b97c5"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ms_my.json"
-hash = "26efd27000fd0302d0cf727731c5da907712549df0f26a18848976e4f0902ff7"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/pl_pl.json"
-hash = "894776d9af25cc3372c027fc36bf12a25f8558857f3461c8ea7a2c66b7a0b63c"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ro_ro.json"
-hash = "f2f5dd32c2b0c905fd9dbee03dccfab71ddc4df9cda7c39b93672d3df30579e6"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ru_ru.json"
-hash = "ecfa56a3a4807ba8aaf70d50740b6bf1d398c0f40726685d5c16567f8f63246f"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/uk_ua.json"
-hash = "be34a0fa7710209f151f89524339fef9f7fbc8328ffa0eb385e53ca57d5273f6"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/vi_vn.json"
-hash = "e353870c54a5876db06d7d65f10424b528f0fb95d436c02683be5641c931bfc9"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json"
-hash = "4797539126333dad662b4c329af6baa839fc38fad4cc47c3e914c8723eeec5b6"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zh_tw.json"
-hash = "cfb038a8583eeb5996fed030c80791cdfc960838075746b7288932b921a925e5"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zlm_arab.json"
-hash = "7fff33a34f353a359dffb40c742e3b7091e479f158383a18700704ac41d17f8e"
-
-[[files]]
-file = "config/modpack_defaults/config/crash_assistant/scripts/log_analysis/blame-mods.jexl"
-hash = "de66a45e91c5c7d55c26d22b62c8474d2cc980a53e2904719a6e8f5d1381fed7"
+hash = "233f0b8fe8edb874da49602ae67476fdf37a6d5a78db434f863ccba4b4f86565"
 
 [[files]]
 file = "config/modpack_defaults/config/cwb.json"
@@ -299,10 +151,6 @@ hash = "80297e40e6a26d43bde0fdc33cbc409c138fb83ccdf0dc0f65a40c6c088cdeec"
 [[files]]
 file = "config/modpack_defaults/config/dynamic_fps.json"
 hash = "f773c03c1cce5797e4d4698939ba8a06f421101a0403b8e018c3f3d86e752a45"
-
-[[files]]
-file = "config/modpack_defaults/config/fabric_loader_dependencies.json"
-hash = "b7ab67fadc691fe32763a4082c2cdc82c834e1cfd1690dc85930d2c4b41fb2cf"
 
 [[files]]
 file = "config/modpack_defaults/config/fastquit.toml"
@@ -429,6 +277,11 @@ file = "config/zoomify.json"
 hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
+file = "mods/audiothrottle.pw.toml"
+hash = "6d9c37057e305eec163b0763159c5942e98e9a2ef6110d228aac275046d1ad43"
+metafile = true
+
+[[files]]
 file = "mods/auth-me.pw.toml"
 hash = "1562c21781759f538378d67275bac4497dd15b68b85d13e9c5b613a1ba46cacc"
 metafile = true
@@ -464,6 +317,11 @@ hash = "d8e2eb843f684b6abe48010c4ebf3e1300bd0fe9a4132e2744757d850171f4b7"
 metafile = true
 
 [[files]]
+file = "mods/crash-assistant.pw.toml"
+hash = "43ef0bb1429967ec7e17d8617db04b208b5b9f9b4c54a1e690752119899e2a21"
+metafile = true
+
+[[files]]
 file = "mods/cubes-without-borders.pw.toml"
 hash = "eea438809609e7d82834cd660f7862bebe13bbb8dd014c7db5e120c2c7f53b52"
 metafile = true
@@ -476,6 +334,11 @@ metafile = true
 [[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "481192fb349be87304022d2801bdf77be7082217fcdedf15a8f5da0a4e1a5ba5"
+metafile = true
+
+[[files]]
+file = "mods/entity-view-distance.pw.toml"
+hash = "bd7e967a97cdeb9d41c1c89d4a8fd7de404e76156c5b82e0a15efffbd1fbf27b"
 metafile = true
 
 [[files]]
@@ -506,6 +369,11 @@ metafile = true
 [[files]]
 file = "mods/forge-config-api-port.pw.toml"
 hash = "d46f1606904652805121033eeee6d9fb45e1bb8704de365b8121f1f0ebeea6d5"
+metafile = true
+
+[[files]]
+file = "mods/hold-that-chunk-v2.pw.toml"
+hash = "eb90e157646cd2c519fb35d1ebc3c0c1676d970083e142ca083547f28d6ce60c"
 metafile = true
 
 [[files]]
@@ -574,6 +442,11 @@ hash = "8d810b86eb6d8683fdd3b6c967e6e3b2e093bfb53c0e1dec72baec0644a4ef43"
 metafile = true
 
 [[files]]
+file = "mods/no-chat-reports.pw.toml"
+hash = "3584d98b7d30744936893595e1a129350abdbcb992aec5385153d75ca56bb1fc"
+metafile = true
+
+[[files]]
 file = "mods/paginatedadvancements.pw.toml"
 hash = "f8231b6ff29c1ff27d5acd191929609e98706c498abe61369db53554b0638548"
 metafile = true
@@ -624,6 +497,16 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "4c1f9c2dd215d39639501bcf7e87927ea2307dc161a4f59000ab445ccc311f8d"
+metafile = true
+
+[[files]]
+file = "mods/zconfig.pw.toml"
+hash = "b98760ef5618b9eadd860c3af29a3057df9ca66e25cabe076477d44abcd806e3"
+metafile = true
+
+[[files]]
+file = "mods/zfastnoise.pw.toml"
+hash = "0fa47b50a2c3745d0c6d0c042306aaf3fa3f7ad318530d5f57fcf1a79c6d4c37"
 metafile = true
 
 [[files]]
