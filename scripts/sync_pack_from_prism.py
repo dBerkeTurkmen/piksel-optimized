@@ -42,6 +42,9 @@ EXCLUDED_CONFIG_ENTRIES = (
     "highlighter.toml", "lambdynlights.toml", "MouseTweaks.cfg", "puzzle.json", "skyboxify.json",
     "sodium-shadowy-path-blocks-options.json", "viafabricplus", "emf", "etf", "optigui", "polytone",
     "shulkerboxtooltip.json", "bettermounthud.json",
+    # Removed the same day because they mislead server admins, the pack's audience: Hold That Chunk shows chunks the
+    # server has unloaded, No Chat Reports hides the chat-signing state vanilla players see.
+    "HoldThatChunk_V2", "NoChatReports", "fabric_loader_dependencies.json",
 )
 USER_AGENT = "piksel-optimized-pack-sync"
 

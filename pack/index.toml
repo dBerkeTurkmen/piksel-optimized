@@ -352,11 +352,6 @@ hash = "1d170797a2b6abd065257eb2a4c96b6f496da77b6df6c34ebd556dd8a3add4ab"
 metafile = true
 
 [[files]]
-file = "mods/hold-that-chunk-v2.pw.toml"
-hash = "e6db4bf772c98a26399b745cd824e17dc8ec856017bb49bac28f0a4a4f885830"
-metafile = true
-
-[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "e21b64481b1bd0f3f3760a50fa68bbcb5eb559980c9b881998f7e538c1894fd9"
 metafile = true
@@ -409,11 +404,6 @@ metafile = true
 [[files]]
 file = "mods/nbt-autocomplete.pw.toml"
 hash = "f5d8613ced34476638e937165c29cf1639ad3cc5bf94e24b660c79e54e93ba8f"
-metafile = true
-
-[[files]]
-file = "mods/no-chat-reports.pw.toml"
-hash = "aa4d13fbb84eebde517f4f4038979ed78fe8ff4669ebec18a12aeda8a9b13e59"
 metafile = true
 
 [[files]]
