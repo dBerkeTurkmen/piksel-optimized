@@ -1,12 +1,12 @@
 name = "Piksel Optimized 1.21.11"
 author = "Piksel Blok"
-version = "1.4.0"
+version = "1.5.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "ca60ddc2714c014cf957fbae6b8c35b0876d9a6bf746a0a981081ef8bcda513d"
+hash = "b31e6411487444a7c8c3b4c3586b52ab83089f6f6fe4693d0f3d1ac4b8e78173"
 
 [versions]
 fabric = "0.20.1"

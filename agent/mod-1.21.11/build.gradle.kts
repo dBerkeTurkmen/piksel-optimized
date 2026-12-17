@@ -7,7 +7,7 @@ plugins {
 
 group = "com.pikselblok"
 base.archivesName = "piksel-agent"
-version = "0.2.0+1.21.11"
+version = "0.3.0+1.21.11"
 
 repositories {
     maven("https://maven.fabricmc.net/")

@@ -13,7 +13,7 @@ repositories {
 // 0.169.0+26.3 for build lab cameras that join a 26.3 server.
 val minecraftVersion = providers.gradleProperty("minecraftVersion").getOrElse("26.4")
 val fabricApiVersion = providers.gradleProperty("fabricApiVersion").getOrElse("0.169.4+26.4")
-version = "0.2.0+$minecraftVersion"
+version = "0.3.0+$minecraftVersion"
 
 // Classes whose API differs on an older 26.x release live under versions/<release>/java and replace the same
 // file of src/main/java. An older release also takes the copies of every newer listed release it has no copy

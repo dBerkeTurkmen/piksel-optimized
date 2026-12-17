@@ -6,6 +6,15 @@ Let an AI assistant see and play your Minecraft game. Piksel Agent is a Fabric c
 
 It drives the real game client, so everything a player can do is in reach: walking and pathfinding, looking, mining and placing blocks, attacking, crafting, inventories and chests, server menus, signs, chat and commands. The assistant reads the game as data (state, inventory, nearby blocks and entities, scoreboard, boss bars, tab list, chat, events) and asks for a screenshot only when it needs to see.
 
+On top of that it can:
+
+- **Use the mouse and keyboard directly**: move, click, drag and scroll in any screen, press keys and key combos, type text, and list every element on screen with its position, item and tooltip, so modded screens work too.
+- **Move like a player**: smooth, human-like turns, creative flight, elytra flight with fireworks, riding horses, boats and other mounts, and fighting a target until it dies.
+- **Build schematics** (`.schem`, `.litematic`, structure `.nbt`, or an inline block list) block by block with the right facing for stairs, doors, logs and the like, and save a region as a `.schem`.
+- **Hear and record**: list the sounds around the player with direction and subtitle, and record the screen to MP4 or GIF (needs `ffmpeg` on the PATH).
+- **Run the session**: disconnect, switch servers, open or create singleplayer worlds, read and change game options and key bindings, and quit the game.
+- **React on its own**: keep a totem in the off hand, wear the best armor, and stop before lava, fire or a deep fall.
+
 ## Safety
 
 - The API listens on `127.0.0.1` only: nothing outside your computer can reach it.

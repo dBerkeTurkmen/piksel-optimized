@@ -28,7 +28,7 @@
 |---|---|
 | **The pack** | About 40 mods on top of [Fabulously Optimized](https://github.com/Fabulously-Optimized/fabulously-optimized), kept to performance and a few useful tools: Sodium, Lithium, Iris shaders, entity culling, Entity View Distance, zoom, Jade, Crash Assistant and more. No purely cosmetic mods, and nothing that hides what the server really sends (see [Differences from vanilla](#differences-from-vanilla)). Seven shader packs ready to pick. |
 | **Piksel Optimized** (mod) | Replaces the multiplayer screen with a server browser. Comes with about 3000 servers from 10 regions, filtered for fakes and scams. |
-| **Piksel Agent** (mod + MCP) | Lets Claude, ChatGPT or Codex see your game and play it: walk, mine, craft, chat, open menus. Runs only on your own computer. [Read more](agent/README.md). |
+| **Piksel Agent** (mod + MCP) | Lets Claude, ChatGPT or Codex see your game and play it: walk, fly, fight, mine, craft, build schematics, chat, open menus. Runs only on your own computer. [Read more](agent/README.md). |
 
 ## Install
 

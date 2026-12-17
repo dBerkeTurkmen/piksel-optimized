@@ -407,8 +407,8 @@ hash = "f5d8613ced34476638e937165c29cf1639ad3cc5bf94e24b660c79e54e93ba8f"
 metafile = true
 
 [[files]]
-file = "mods/piksel-agent-0.2.0+26.4.jar"
-hash = "e3673dea185a91393beabaa9783f692664b6052c180ed1d141c86f6b15a9d552"
+file = "mods/piksel-agent-0.3.0+26.4.jar"
+hash = "6c17d36acd7a9e6efee60caa1849d22cdd94f8a9099005549da9d1c2e36426ed"
 
 [[files]]
 file = "mods/piksel-optimized-1.1.0+26.4.jar"
